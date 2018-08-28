@@ -1,4 +1,3 @@
 # Fanray
 
-A blog application built with [ASP.NET Core](https://github.com/aspnet/Home) and supports [Open Live Writer](http://openlivewriter.org/).
-
+A blog built with [ASP.NET Core](https://github.com/aspnet/Home) and [Vue.js](https://vuejs.org).
