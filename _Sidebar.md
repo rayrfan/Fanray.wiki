@@ -1,0 +1,10 @@
+## TOC
+
+1. [[Home]]
+1. [[Setting up Fanray]]
+1. [[Using the Composer]]
+   - [[Editor]]
+   - [[Shortcodes]]
+1. [[Deploying to Azure]]
+1. [[Architecture]]
+1. [[Roadmap]]
