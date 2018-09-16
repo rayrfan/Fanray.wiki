@@ -1,14 +1,35 @@
 # Fanray
 
-This wiki will cover the detailed information on using and understanding the Fanray project.
+This wiki covers detailed information to help you get the most out of the Fanray project.
 
 ## Getting Started
 
 1. [[Home]]
 1. [[Setting up Fanray]]
-1. [[Using the Composer]]
-   - [[Editor]]
-   - [[Shortcodes]]
 1. [[Deploying to Azure]]
+1. [[Using the Blog]]
+   - [[Categories]]
+   - [[Comments]]
+   - [[Composer]]
+   - [[Media Gallery]]
+   - [[Open Live Writer]]
+   - [[Posts]]
+   - [[RSS]]
+   - [[SEO]]
+   - [[Settings]]
+   - [[Shortcodes]]
+   - [[Tags]]
+   - [[Themes]]
+   - [[Users]]
 1. [[Architecture]]
+   - [[Caching]]
+   - [[Error Handling]]
+   - [[Image Resizing]]
+   - [[Logging]]
+   - [[MetaWeblog API]]
+   - [[Preferred Domain]]
+   - [[Settings]]
+   - [[Storage]]
+   - [[Testing]]
+   - [[Validation]]
 1. [[Roadmap]]
