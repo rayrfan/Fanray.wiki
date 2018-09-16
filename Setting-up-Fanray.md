@@ -1,18 +1,13 @@
 ## Prerequisite
 
-Fanray v1.1 requires
-
-- [.NET Core 2.1 or later](https://www.microsoft.com/net/download)
-- [SQL Server](https://www.microsoft.com/en-us/sql-server/sql-server-downloads)
-
-Any one of the free SQL Server editions, LocalDB, Express, Developer will be sufficient.  Fanray can work with other databases like Sqlite but it officially supports SQL Server.
+Fanray v1.1 runs on [.NET Core 2.1](https://www.microsoft.com/net/download) and [SQL Server](https://www.microsoft.com/en-us/sql-server/sql-server-downloads). Any of the free SQL Server editions, LocalDB, Express, Developer will be sufficient.
 
 ## Start running
 
-Clone the repo, then run from either [Visual Studio 2017](https://www.visualstudio.com/vs/community/) or command line.
+Clone the repo then run from either [VS2017](https://www.visualstudio.com/vs/community/) or command line.
 
 - VS2017: open Fanray.sln, make sure Fan.Web is the startup project, ctrl + F5
-- Command line: do the following
+- Command line: do the following, then go to http://localhost:5001
  ```
 cd <sln folder>
 dotnet restore
@@ -28,7 +23,7 @@ Database is created for you on app initial launch. Below is the default connecti
 },
 ```
 
-You will see the blog setup page on the first launch.
+The blog setup page will show up on initial launch, simply fill the form out and create your blog.
 
 ## Create My Blog
 
