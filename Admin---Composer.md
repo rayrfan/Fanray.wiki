@@ -18,7 +18,7 @@ You can choose any year, month and date, the time will just be the time you hit 
 
 ## Category
 
-All posts must have a least one category.  The out of box default is "Uncategorized", you can update it.
+All posts must have a least one category.  See [[Admin - Categories]].
 
 ## Tags
 
