@@ -23,10 +23,8 @@ Database is created for you on app initial launch. Below is the default connecti
 },
 ```
 
-The blog setup page will show up on initial launch, simply fill the form out and create your blog.
-
 ## Create My Blog
 
-On the initial launch you will see the following form, fill it out.
+The blog setup page will show up on initial launch, simply fill the form out and create your blog.
 
 ![](img/Create-My-Blog.PNG)
