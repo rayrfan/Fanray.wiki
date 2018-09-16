@@ -1,6 +1,6 @@
 # Fanray
 
-This wiki covers detailed information to help you get the most out of the Fanray project.
+This wiki covers detailed information on using and understanding the Fanray project.
 
 ## Getting Started
 
