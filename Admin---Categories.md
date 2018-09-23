@@ -1,11 +1,13 @@
-Categories are used when you want to write very different topics, such as Technology and Cooking.  They are intended to support multi-blog scenario where I want to publish very different content but don't want to have 2 separate sites.
+Categories are used when you want to write completely different topics, such as Technology and Cooking.  For more fine-grained categorizatioin consider to use Tags.
 
-## Set Default Category
+![](img/Admin-Categories.png)
 
-The out of box default is "Uncategorized", if you don't like this name you update to something more meaningful.
+## Default Category
 
-## Add Category
+All posts belong to one category.  The default category is "Uncategorized" out of box, feel free to update it ot something more meaningful.
 
-## Update Category
+You can set any category as the default, as the image above shows. when you open Composer to create a new post that will be the category automatically selected for you.
 
-## Delete Category
+## Add / Update / Delete Category
+
+You can add, update and delete a category as shown in the image above.  But you cannot delete the default category.
