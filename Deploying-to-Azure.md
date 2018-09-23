@@ -11,13 +11,13 @@ Go to Azure Portal, click on New and choose **Web App + SQL template** will crea
 
 Here is a screen shot of mine afterward, you can name the resources anything.
 
-![](img/Fanray-Azure-Resources.png)
+![](img/Azure-Resources.png)
 
 ## Connection String
 
 After creating all the resources, go to your App Service > Application settings, under Connection strings there should be an entry named “**defaultConnection**” pointing to the SQL server and database you just created.
 
-![](img/defaultconnection.png)
+![](img/Azure-defaultconnection.png)
 
 ## Storage Account and Application Insights
 
@@ -29,7 +29,7 @@ TODO insert pics
 
 After creating these two resources, add your Application Insights Instrumentation Key and Blob storage connection string to your App Service App settings.
 
-![](img/add-blob-connstr-and-appinsights-key.png)
+![](img/Azure-blob-connstr-appinsights-key.png)
 
 ## Deployment
 
