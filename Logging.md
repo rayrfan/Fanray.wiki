@@ -7,7 +7,7 @@ Fanray uses Structured Logging and logs to the following sources
 
 The logging level and output sources can be configured in `appsettings.json`.  By default in **Development** it logs to Console, Seq and Application Insights and in **Production** Text file and Application Insights.
 
-## Structured Logging example
+## Structured Logging
 
 Structured Logging enables you to dump entire objects as JSON into the logs and later search for them with their properties.
 
@@ -42,8 +42,14 @@ The configuration for Seq is in `appsettings.json`, to use it during development
 
 As an example, when I publish a new post from Open Live Writer, Seq records the following.  It shows a round trip of request with id "**0HLH1ICD1KGGF:00000001**", the bottom rectangle shows the start of the request while the top rectangle marks the finish of it.
 
-<img src="img/Logging.png" />
+<img src="img/Logging-seq.png" />
 
 ## Application Insights
 
 TODO
+
+## File
+
+Logging to file on Azure can be found in the following place after you open Kudu from the Azure Portal, `d:\home\site\wwwroot\logs`
+
+<img src="img/Logging-file-Azure.png" />
