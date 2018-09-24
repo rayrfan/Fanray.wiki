@@ -1,6 +1,6 @@
 Categories are used when you want to write completely different topics, such as Technology and Cooking.  For more fine-grained categorizatioin consider to use Tags.
 
-<img src="../img/Admin-Categories.PNG" />
+<img src="img/Admin-Categories.PNG" />
 
 ## Default Category
 
