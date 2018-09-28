@@ -1,6 +1,6 @@
 Settings page allows you to save site and blog settings.
 
-![](img/Admin-Settings.png)
+<img src="img/Admin-Settings.PNG" />
 
 ## Site Settings
 

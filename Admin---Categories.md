@@ -1,4 +1,4 @@
-Categories are used when you want to write completely different topics, such as Technology and Cooking.  For more fine-grained categorizatioin consider to use Tags.
+Categories are used when you want to write completely different topics, such as Technology and Cooking.  For more fine-grained categorizatioin consider using Tags.
 
 <img src="img/Admin-Categories.PNG" />
 
