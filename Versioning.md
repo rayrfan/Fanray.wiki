@@ -1,11 +1,13 @@
-To get new features / fixes to users faster, I am adopting the following version methodology starting v1.1
+Fanray will use a **major.minor.patch-(a|b|rc)[1-9]** version scheme starting v1.1. To get releases to users faster, a release is planned every milestone. Milestones are (bi-)weekly.
 
-| Life Cycle | Description | Example | Notes
-| --- | --- |  --- | ---  
-| **alpha** | not feature complete | v1.1-a1 | An alpha release contains one or more new features or fixes.
-| **beta** | feature complete but contains bugs | v1.1-b1 | A beta release contains one or more fixes.
-| **rc** | a beta that is potentially production ready | v1.1-rc1 | A rc release contains one or more fixes.
-| **rtm** | official relase | v1.1 | _No strings attached :)_
-| **patch** | bug fixes after an official release | v1.1.1 | The 3rd number appears.
-| **breaking change** | generally DB schema changes | v1.2 | The 2nd number increases.
-| **major feature** | a significant feature added | v2.0 | The 1st number increases.
+The table shows an example of this version scheme for the next full release cycle, assuming the current official release is v1.0.
+
+| Life Cycle | Version Example | Description
+| --- | --- |  ---
+| **alpha** | v1.1-a1 | Active development stage. Each alpha release contains one or more new features or fixes. During alpha stage breaking changes like DB schema updates are common.
+| **beta** | v1.1-b1 | Planned features are complete. Each beta release contains fixes only, no breaking changes.
+| **rc** | v1.1-rc1 | A rc is a beta that is potentially production ready. Each rc release contains fixes only, no breaking changes.
+| **rtm** | v1.1 | An official release.
+| **patch** | v1.1.1 | Bug fixes after an official release.
+| **minor** | v1.2 | About 20 milestones away from v1.1.
+| **major** | v2.0 | A significant value added to the product, not time bound.
