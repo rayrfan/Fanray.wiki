@@ -2,7 +2,7 @@ Fanray supports [Open Live Writer](http://openlivewriter.org/) by implementing t
 
 ## Get started
 
-- Launch the web app
+- First have the web app running either locally or from remote
 - Install and open OLW > Add blog account... > Other services > type in
   - Web address of your blog
   - User name
