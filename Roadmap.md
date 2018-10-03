@@ -1,4 +1,4 @@
-The timeframe and planned features can change at anytime without notice.
+_Note: the timeframe and planned features can change at anytime without notice._
 
 - v1.0 - Minimal Viable Product (Oct 2017)
 - v2.0 - Admin Panel (Nov 2018)
