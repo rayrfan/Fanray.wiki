@@ -1,1 +1,0 @@
-I went through a few editors before choosing CKEditor5 for it has a balance on stability, ease of use and features.

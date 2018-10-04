@@ -1,12 +1,24 @@
-Fanray v2.0 has the basic theme infrastructure implemented but it only comes with one theme, v2.1 will bring a second one.  In the meantime it's not hard to create your own.
+Fanray v2.0 comes with only one theme, v2.1 will bring a second one.  In the meantime it's not hard to create your own.
 
-Go to Fan.Web and take a look at the `Themes` folder you will find the Clarity theme there.  It's a theme I created with Bootstrap4, you dupliate this folder to build your own theme. But first let's go over what's in it.
+## Folders
+
+Go to `Fan.Web` and take a look at the `Themes` folder you will find the Clarity theme there.  It's a theme I created with Bootstrap4, you can dupliate this folder to build your own theme. But first let's go over what's in it.
 
 Under the Clarity folder there are 3 folders `js`, `scss` and `Views`. The js and scss are your javascript and css code, they will be built and placed in the Fan.Web/wwwroot/Themes/Clarity `js` and `css` folders respectively, see the 2nd picture below.
 
 The `Views` folder is where your site pages are, it's composed of a list of razor views, partial views and view components.  If you've ever developed Asp.net Core web applications these should be very familiar to you.  
 
-The key is to go through each .cshtml and see what data they try to render.  All data displayed come from View Models, check them out.  Your theme really has no limits other than displaying these data, it can use whatever frontend framework you please.
+## View Models
 
-![](img/Theme.png)
-![](img/Theme-wwwroot.png)
+Generally a theme really has no limits on what frontend framework it uses so long they display the correct data. Each .cshtml renders data from View Models, for blog specific view models it's located in Fan.Blog/ViewModels, for non blog specific ones Fan.Web/ViewModels.  
+
+## Key CSS files
+
+If you look at the picture to the right, you see two css file in the wwwroot folder `styles.css` and `content.css` and each Fanray theme must have these two files.
+
+The **styles.css** is the main css file for your theme, while **contnet.css** contains typography specific css used by the Composer's Editor, this way the user will see the exact same styling of her content right inside the editor.
+
+<p align="center">
+<img src="img/Theme-folder.png" />
+<img src="img/Theme-folder-wwwroot.png" />
+</p>
