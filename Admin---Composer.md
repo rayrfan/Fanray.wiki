@@ -61,6 +61,8 @@ When you set the **Display post in** option to `Excerpt` on the [Blog settings](
 
 ## Editor
 
+### Basic Content
+
 The Composer uses CKEditor5 for content editing, I highly recommend checkout its [documentation](https://ckeditor.com/docs/ckeditor5/latest/features/index.html) on how to input different content elements, [keyboard shortcuts](https://ckeditor.com/docs/ckeditor5/latest/features/keyboard-support.html) and [Markdown](https://ckeditor.com/docs/ckeditor5/latest/features/markdown.html) support.
 
 As a challenge, try input the following yourself
@@ -68,6 +70,12 @@ As a challenge, try input the following yourself
 - paste some html content without styles
 - add heading, list, bold text with markdown
 - add link without clicking the toolbar, then try move your cursor outside the link to contiune typing regular text
+
+### Images
+
+Clicking on the image icon on the toolbar will launch the Media Gallery and you can upload and select images to insert, see [Admin - Media Gallery](https://github.com/FanrayMedia/Fanray/wiki/Admin---Media-Gallery) for details.
+
+### Limitations and Workarounds
 
 The editor does have limitations, but CKEditor team is actively working on these
 
