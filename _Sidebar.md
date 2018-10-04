@@ -15,7 +15,7 @@
    - [[Open Live Writer]]
    - [[Preferred Domain]]
    - [[RSS]]
-   - [[SEO]]
+   - [[SEO-Friendly URLs]]
    - [[Shortcodes]]
    - [[Themes]]
 1. [[Architecture]]
