@@ -14,9 +14,10 @@ Generally a theme really has no limits on what frontend framework it uses so lon
 
 ## Key CSS files
 
-If you look at the picture to the right, you see two css file in the wwwroot folder `styles.css` and `content.css` and each Fanray theme must have these two files.
+If you look at the picture to the right, you see two css file in the wwwroot folder `styles.css` and `content.css`.  All Fanray themes must provide these 2 css files
 
-The **styles.css** is the main css file for your theme, while **contnet.css** contains typography specific css used by the Composer's Editor, this way the user will see the exact same styling of her content right inside the editor.
+- **style.css**: the theme styles for client site.
+- **content.css**: the content styles for the editor, it includes **typography** and the **content width** from the theme styles. This css file enables user to see the exact post styling while the user is still composing the post.
 
 <p align="center">
 <img src="img/Theme-folder.png" />
