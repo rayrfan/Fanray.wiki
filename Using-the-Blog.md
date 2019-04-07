@@ -1,1 +1,11 @@
-The blog has the public facing site and the admin panel. This section helps you get most out of using Fanray.
+- [[Composer]]
+- [[Posts]]
+- [[Media Gallery]]
+- [[Categories]]
+- [[Tags]]
+- [[Users]]
+- [[Settings]]
+- [[Open Live Writer]]
+- [[RSS]]
+- [[SEO-Friendly URLs]]
+- [[Shortcodes]]

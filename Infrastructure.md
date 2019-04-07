@@ -1,5 +1,4 @@
-Infrastructure are foundational services on which Fanray is built.
-
+- [[Architecture]]
 - [[Caching]]
 - [[Error Handling]]
 - [[Image Resizing]]

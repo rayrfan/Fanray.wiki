@@ -1,7 +1,0 @@
-- [[Composer]]
-- [[Posts]]
-- [[Media Gallery]]
-- [[Categories]]
-- [[Tags]]
-- [[Users]]
-- [[Settings]]
