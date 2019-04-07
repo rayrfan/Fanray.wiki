@@ -1,6 +1,6 @@
 # Fanray
 
-This wiki covers detailed information on using, deploying and developing the Fanray project.
+Fanray is a blog and webapp starterkit built with .NET Core. This wiki covers detailed information on using, deploying and developing the Fanray project.
 
 ## Getting Started
 
