@@ -35,5 +35,3 @@
    - [[Validation]]
 1. [[Themes]]
 1. [[Widgets]]
-1. [[Roadmap]]
-1. [[Versioning]]

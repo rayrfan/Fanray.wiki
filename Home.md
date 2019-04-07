@@ -39,5 +39,3 @@ Fanray is a blog and webapp starterkit built with .NET Core. This wiki covers de
    - [[Validation]]
 1. [[Themes]]
 1. [[Widgets]]
-1. [[Roadmap]]
-1. [[Versioning]]
