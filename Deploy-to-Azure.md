@@ -1,6 +1,9 @@
-To get Fanray running on Azure involoves creating a few Azure Resources and then simply deploying it.
+- [Create Resources](#create-resources)
+- [Connection String](#connection-string)
+- [Additional Resources](#additional-resources)
+- [Deployment](#deployment)
 
-## Azure App Service and SQL Database
+## Create Resources
 
 To deploy Fanray to Azure App Services, at a minimum you need
 
@@ -19,9 +22,9 @@ After creating all the resources, go to your App Service > Application settings,
 
 ![](img/Azure-defaultconnection.png)
 
-## Storage Account and Application Insights
+## Additional Resources
 
-These are not required, but I recommend them.
+Storage Account and Application Insights are not required, but I recommend them.
 
 Fanray can use Azure Blob storage to store uploaded files and log to Application Insights in addition to log files. These can be configured in `appsettings.Production.json`.
 
