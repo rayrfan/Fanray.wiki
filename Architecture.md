@@ -1,3 +1,5 @@
+Fanray has an _extensible_ and _multitiered_ architecture.
+
 - [Extensible](#Extensible)
 - [Multitiered](#Multitiered)
 
