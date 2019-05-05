@@ -1,4 +1,6 @@
-Currently the posts of the blog are either `Published` or `Draft`, the published posts are visible to the public while drafts are not. Once a post is published, it's public URL will consist of the post's year, month as well as slug information.
+# Posts
+
+The blog posts can be either `Published` or `Draft`; more status like `Deleted` may be added in the future. The published posts are visible to the public while drafts are not. Once a post is published, it's public URL will consist of the post's year, month as well as slug information.
 
 Warning: take caution if you have to update a published post's Post Date or Slug, it may have SEO implications.
 

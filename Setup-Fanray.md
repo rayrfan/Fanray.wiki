@@ -13,15 +13,15 @@ Fanray v1.1 runs on [.NET Core 2.2](https://www.microsoft.com/net/download) and 
 
 ## Start Running
 
-Clone the repo then run from either [VS2017](https://www.visualstudio.com/vs/community/) or command line.
+Clone the repo then run from either [VS2019](https://www.visualstudio.com/vs/community/) or command line.
 
-- VS2017: open `Fanray.sln`, make sure `Fan.Web` is the startup project, ctrl + F5
+- VS2019: open `Fanray.sln`, make sure `Fan.WebApp` is the startup project, Ctrl + F5
 - Command line: do the following, then go to http://localhost:5001
 
  ```text
 cd <sln folder>
 dotnet restore
-cd src/Fan.Web
+cd src/Core/Fan.WebApp
 dotnet run
 ```
 

@@ -1,3 +1,5 @@
+# Storage
+
 Your uploaded images are resized and then saved in one of two places either on the file system or Azure Blob Storage.
 
 If you want to have as few external services as possible or one day zip up your website and have all images that come with it, use the file system.  But if you want these images off to a separate domain, I recommend Azure Blob Storage.

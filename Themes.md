@@ -1,8 +1,9 @@
-Fanray v2.0 comes with only one theme, v2.1 will bring a second one.  In the meantime it's not hard to create your own.
+This section talks about how to create and design a new theme for Fanray.
 
 ## Folders
 
-Go to `Fan.Web` and take a look at the `Themes` folder you will find the Clarity theme there.  It's a theme I created with Bootstrap4, you can dupliate this folder to build your own theme. But first let's go over what's in it.
+The easiest way to create a brandnew theme is to copy an existing one. Go to `src\Themes` and make a copy of the default `Clarity` theme.  It's a theme I created with Bootstrap4, you can dupliate this folder to build your own theme. But first let's go over what's in it.
+
 
 Under the Clarity folder there are 3 folders `js`, `scss` and `Views`. The js and scss are your javascript and css code, they will be built and placed in the Fan.Web/wwwroot/Themes/Clarity `js` and `css` folders respectively, see the 2nd picture below.
 
