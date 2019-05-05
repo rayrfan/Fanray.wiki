@@ -38,4 +38,4 @@ There are many ways to deploy to Azure, you can do it from Visual Studio or GitH
 
 - [Publish a Web app to Azure App Service using Visual Studio
 ](https://docs.microsoft.com/en-us/visualstudio/deployment/quickstart-deploy-to-azure?view=vs-2019)
-[Deploy GitHub source code repositories to an Azure App Service](https://blogs.msdn.microsoft.com/benjaminperkins/2017/05/10/deploy-github-source-code-repositories-to-an-azure-app-service/)
+- [Deploy GitHub source code repositories to an Azure App Service](https://blogs.msdn.microsoft.com/benjaminperkins/2017/05/10/deploy-github-source-code-repositories-to-an-azure-app-service/)
