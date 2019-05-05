@@ -7,8 +7,8 @@
 
 To deploy Fanray to Azure App Services, at a minimum you need
 
-- Azure App Service
-- SQL Database
+- **Azure App Service**
+- **SQL Database**
 
 Go to Azure Portal, click on New and choose **Web App + SQL template** will create these. Note you will also end up creating a Resource Group, Service Plan and SQL Server through this process.
 
@@ -24,7 +24,7 @@ After creating all the resources, go to your App Service > Application settings,
 
 ## Additional Resources
 
-Storage Account and Application Insights are not required, but I recommend them.
+**Storage Account** and **Application Insights** are not required, but I recommend them.
 
 Fanray can use Azure Blob storage to store uploaded files and log to Application Insights in addition to log files. These can be configured in `appsettings.Production.json`.
 
