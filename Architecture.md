@@ -1,19 +1,5 @@
-# Fanray Architecture
-
-Fanray has an _extensible_ and _multitiered_ architecture.
-
 - [Extensible](#Extensible)
-  - [Extensions](#Extensions)
-  - [Solution Structure](#solution-structure)
-  - [Limitation](#Limitation)
 - [Multitiered](#Multitiered)
-  - [Client](#Client)
-  - [Web](#Web)
-    - [Clarity Theme](#clarity-theme)
-    - [Admin Panel](#admin-panel)
-  - [Domain](#Domain)
-  - [Data](#Data)
-  - [Storage](#Storage)
 
 ## Extensible
 

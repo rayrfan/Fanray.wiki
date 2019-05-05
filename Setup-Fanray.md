@@ -1,5 +1,3 @@
-# Setting up Fanray
-
 - [Prerequisite](#prerequisite)
 - [Start Running](#start-running)
 - [Create My Blog](#create-my-blog)

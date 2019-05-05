@@ -1,6 +1,4 @@
-# Fanray Blog Manual
-
-> Tip: I recommend briefly going over the Composer section; knowing how to effectively input different contents in the Editor will help you become more productive blogging.
+Tip: I recommend briefly going over the Composer section; knowing how to effectively input different contents in the Editor will help you become more productive blogging.
 
 - [[Composer]]
 - [[Open Live Writer]]
