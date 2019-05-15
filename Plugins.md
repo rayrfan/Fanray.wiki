@@ -1,5 +1,3 @@
-# Description
-
 A plugin adds a feature that can be turned on or off by activating or deactivating the plugin, it may or may not have any UI element. Develop a plugin when the feature is optional to the core app. Plugins help the core stay focused on essential functionality and not to become bloated.
 
 ![](img/Plugins.png)

@@ -1,5 +1,3 @@
-# Description
-
 A widget is a piece of UI that displays inside widget areas normally surround the main contents of a website. They are frequently seen on applications such as CMS, Blog and eCommerce. Develop a widget when you want to show a visual element that user can drag and drop between widget areas. Widget areas are either system defined or custom defined by theme designers.
 
 ![](img/Widgets.png)
