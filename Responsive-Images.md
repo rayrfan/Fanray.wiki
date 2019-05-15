@@ -1,0 +1,3 @@
+[Responsive images](https://developer.mozilla.org/en-US/docs/Learn/HTML/Multimedia_and_embedding/Responsive_images) are a part of responsive web design. Depending on client's resolution and size, responsive images allow the best image to serve the client. It's done through img tag's `srcset` and `sizes` attributes.
+
+The srcset attribute contains a list of images of different sizes and the sizes attribute contains conditions on when to serve which size. The src attribute is still used and it's normally given a medium size. If the browser does not support srcset, it'll just ignore it and use src instead.
