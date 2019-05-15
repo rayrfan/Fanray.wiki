@@ -27,6 +27,7 @@
    - [[Tags]]
    - [[Users]]
    - [[Settings]]
-   - [[Shortcodes]]
    - [[RSS]]
    - [[SEO-Friendly URLs]]
+   - [[ForkMeRibbon Plugin]]
+   - [[Shortcodes Plugin]]

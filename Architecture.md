@@ -1,4 +1,4 @@
-Fanray has an _extensible_ and _multitiered_ architecture.
+Fanray has an extensible and multitiered architecture.
 
 - [Extensible](#Extensible)
 - [Multitiered](#Multitiered)
@@ -9,39 +9,39 @@ Fanray has an _extensible_ and _multitiered_ architecture.
 
 ### Extensions
 
-Fanray provides an extension mechanism for you to bring in additional features and designs by building _plugins_, _themes_ and _widgets_. In addition Fanray is a starter kit that provides essential services and structure for you to build your own _application_.
+Fanray provides an extension mechanism for you to bring in additional features and designs by creating _plugins_, _themes_ and _widgets_. In addition Fanray is a starter kit that provides essential services and structure for you to build your own _application_.
 
 ![](img/Architecture-Extensible-Design.png)
 
-- **Widgets**: A widget is a piece of UI that displays inside widget areas. Develop a widget when you want to show a visual element that user can drag and drop between widget areas. Widget areas are either system defined or defined by theme designers.
-- **Plugins**: A plugin adds a feature and it may or may not have any UI element. Develop a plugin when the feature is optional to the core app. Plugins help the core stay focused on essential functionality and not to become bloated.
+- **Widgets**: A widget is a piece of UI that displays inside widget areas. Develop a widget when you want to show a visual element that user can drag and drop between widget areas. Widget areas are either system defined or custom defined by theme designers.
+- **Plugins**: A plugin adds a feature that can be turned on or off by activating or deactivating the plugin, it may or may not have any UI element. Develop a plugin when the feature is optional to the core app. Plugins help the core stay focused on essential functionality and not to become bloated.
 - **Themes**: A theme is the website visitors see, it has a set of pages deisngers have full control over. It may contain 0 or more widget areas to display widgets, and plugin areas for injecting plugin UI elements.
 - **Applications**: An application is a major functionality people can use, like a blog, forum or ecomerce etc.
 
-### Solution Structure
+### Project Dependencies
 
 | Folders | Description |
 | --- | --- |
 | sln | solution files such as .gitignore
 | sql | .sql upgrade files
 | src | source code
-| &nbsp;&nbsp; Core | Core projects
+| &nbsp;&nbsp; Core | core projects
 | &nbsp;&nbsp;&nbsp;&nbsp; Fan | core class library
 | &nbsp;&nbsp;&nbsp;&nbsp; Fan.Blog | blog application
 | &nbsp;&nbsp;&nbsp;&nbsp; Fan. Web | web infrastructure
 | &nbsp;&nbsp;&nbsp;&nbsp; Fan.WebApp | web application
-| &nbsp;&nbsp; Plugins | Plugin projects, Shortcodes etc.
-| &nbsp;&nbsp; Themes |  Theme projects, Clarity etc.
-| &nbsp;&nbsp; Widgets | Widget projects, SocialIcons etc.
+| &nbsp;&nbsp; Plugins | plugin projects
+| &nbsp;&nbsp; Themes |  theme projects
+| &nbsp;&nbsp; Widgets | widget projects
 | test | test projects
 
-Each extension project contains all necessary files within itself, .cs, .cshtml, .css, .js, .json, images etc. The manifest files are copied over to Fan.WebApp at build time automatically by MSBuild. The client artifacts are prepared and copied to Fan.WebApp's wwwroot by running package.json scripts manually.
+Each extension project, i.e. plugin, widget and theme, contains all necessary files .cs, .cshtml, .css, .js, .json, images etc. The manifest files are copied over to Fan.WebApp at build time automatically by MSBuild. The client artifacts are prepared and copied to Fan.WebApp's wwwroot by running package.json scripts manually.
 
 Fan.Blog, the blog application, lives inside Core project folder. I didn't make application as an extension like widgets, plugins or themes because I want its view files to live with the themes instead of with the application for it's much easier for the designers to work on the themes. The exception are the views inside widgets as they are optional to a theme. If the designer does include widget areas on her theme, then she needs to visit the views of each widget to design the css accordingly.
 
-### Limitation
+Extensions are not limited to plugins, themes and widgets. To develop a new type of extension you can follow these steps.
 
-Ideally the WebApp project should not have any dependencies on widgets, plugins and themes projects. Once these extensions are developed, they should be able to deploy to the main web app by just dropping in their DLL and manifest files at run time. However this requires hot loading and unloading of DLLs, that feature is coming in .NET Core 3.0. Currently, Fan.WebApp still requires project dependencies on these extension projects to get their DLLs.
+Ideally extensions should be deployed to the main web app by a matter of just dropping in their DLL, manifest files etc. at run time, but this requires hot loading and unloading of DLLs. This capability is coming in .NET Core 3.0, so how it would work out remains to be seen. Currently, Fan.WebApp still requires project dependencies on these extension projects to get their DLLs.
 
 ## Multitiered
 
@@ -56,15 +56,11 @@ Right now you can interact with Fanray in a browser or with a client that suppor
 
 ### Web
 
-The Web Tier provides a theme which is the public facing site and an Admin Panel for admins to manage and author posts.
+The Web Tier provides a public facing site which is themed and an Admin Panel for admins to manage and author posts.
 
-#### Clarity Theme
+#### Public Site
 
-The default Clarity theme is a typical multi-page ASP.NET Core MVC app. For MVC applictions I follow the __Skinny Controllers, Fact Models and Dumb Views__ principle.
-
-This allows the Controllers to stay really simple and only take on its primary responsibility of directing traffic. It contains no business or data access logics other than calling service to get some data, convert it to a view model and direct a view to display the view model.
-
-This also allows the Views to focus on only displaying data and perfoming presnetational logic. It thus gives the Designers very clean view pages to do web design and styling.
+The default theme for the public facing site is called Clarity; it is a typical multi-page ASP.NET Core MVC app. For MVC applictions I follow the __Skinny Controllers, Fact Models and Dumb Views__ principle. This allows the Controllers to stay really simple and only take on its primary responsibility of directing traffic. It contains no business or data access logics other than calling service to get some data, convert it to a view model and direct a view to display the view model. This also allows the Views to focus on only displaying data and perfoming presnetational logic. It thus gives the Designers very clean view pages to do web design and styling.
 
 #### Admin Panel
 

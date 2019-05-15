@@ -1,8 +1,11 @@
-When writing a post, you may need to post things like source code or youtube videos, shortcodes make this really easy.
+# Description
 
-## Source code
+When writing a post, you may need to post things like source code or youtube videos, the Shortcodes plugin offers some simple codes that make this really easy.
+
+## The source code shortcode
 
 Fanray uses [SyntaxHighlighter](https://github.com/syntaxhighlighter/syntaxhighlighter) to highlgith source code, here are the [supported languages](http://alexgorbatchev.com/SyntaxHighlighter/manual/brushes/). For example, to post C# code
+
 ```
 [code lang=cs]
 paste your code here...
@@ -38,6 +41,7 @@ The following attributes are supported
 ## YouTube videos
 
 To post a youtube video, get the video's url, any of the two formats will do.
+
 ```
 [youtube https://www.youtube.com/watch?v=MNor4dYXa6U] or 
 [youtube https://youtu.be/MNor4dYXa6U]
