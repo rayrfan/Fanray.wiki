@@ -10,6 +10,7 @@
    - [[Widgets]]
    - [[Caching]]
    - [[Logging]]
+   - [[Settings]]
    - [[Storage]]
    - [[Testing]]
    - [[Image Resizing]]

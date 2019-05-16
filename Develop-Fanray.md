@@ -5,6 +5,7 @@ Tip: To better understand the code, first get an overview on the design, then go
 - [[Widgets]]
 - [[Caching]]
 - [[Logging]]
+- [[Settings]]
 - [[Storage]]
 - [[Testing]]
 - [[Image Resizing]]

@@ -1,8 +1,7 @@
 - [Prerequisite](#prerequisite)
 - [Start Running](#start-running)
 - [Create My Blog](#create-my-blog)
-- [Disqus](#disqus)
-- [Google Analytics](#google-analytics)
+- [Admin Settings](#admin-settings)
 - [Preferred Domain](#preferred-domain)
 
 ## Prerequisite
@@ -37,15 +36,17 @@ Upon initial launch of the app, you will see the following form asking for some 
 
 ![Blog setup](img/Fanray-blog-setup.png)
 
-## Disqus
+## Admin Settings
+
+After you created your blog, go to Settings and enter your Disqus and Google Analytics information.
+
+<img src="img/Admin-Settings.PNG" />
 
 Currently [Disqus](https://disqus.com/) is the only way to do comments, simply copy your **Disqus Shortname** and save it to your [[Admin - Settings]] under Blog settings.
 
 To find your Disqus Shortname, go to disqus.com > Admin > select your site > Settings > General
 
 ![Disqus shortname](img/Comments-disqus-shortname.png)
-
-## Google Analytics
 
 ## Preferred Domain
 
