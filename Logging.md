@@ -1,5 +1,3 @@
-# Logging
-
 Fanray uses Structured Logging and logs to the following sources
 
 - [Structured Logging](#structured-logging)

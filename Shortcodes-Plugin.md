@@ -1,5 +1,3 @@
-# Description
-
 When writing a post, you may need to post things like source code or youtube videos, the Shortcodes plugin offers some simple codes that make this really easy.
 
 ## The source code shortcode
