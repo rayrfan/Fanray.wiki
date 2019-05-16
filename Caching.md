@@ -1,4 +1,4 @@
-Caching helps your application's throughput, most flexibility and reuse Fanray uses caching in its [domain](https://github.com/FanrayMedia/Fanray/wiki/Architecture#domain) layer.
+Caching helps your application's throughput, Fanray uses caching in its [domain](https://github.com/FanrayMedia/Fanray/wiki/Architecture#domain) layer for most flexibility and reuse.
 
 Fanray provides caching through an extension method on the `IDistributedCache` interface. It makes really easy dealing with a common code pattern when working with cache:
 
@@ -6,7 +6,7 @@ Fanray provides caching through an extension method on the `IDistributedCache` i
 - If cache does not have your object, you run some code to get it, usually from database.
 - Then you put the object in cache before you finally return it.
 
-Instead of doing the above over and over again, now caching becomes simpler for example to retrive a list of blog categories.
+Instead of doing the above over and over again, now caching becomes simpler. For example to retrive a list of blog categories, the following few lines of code will do.  It will see if categories are already in cache, if not call data access to retrieve them, put them into cache, then return them.
 
 ```c#
 public async Task<List<Category>> GetAllAsync()
