@@ -12,9 +12,9 @@ Fanray is a blog and web app starter kit for .NET Core. Its extensible design al
 
 - **Applications**: An application is a major functionality people can use, like a blog, forum or ecomerce etc.
 
-Here is the basic flow its tiers and repsonsibilities.
+Here is the basic flow of its tiers and their repsonsibilities.
 
-![](img/Architecture-Tiers.PNG)
+![](img/Architecture-Tiers.png)
 
 - **Client**: You can interact with Fanray using either a browser or with a client that supports _MetaWeblog API_, such as [Open Live Writer](http://openlivewriter.org/).
 
