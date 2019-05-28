@@ -18,10 +18,10 @@ Here is the basic flow of its tiers and their repsonsibilities.
 
 - **Client**: You can interact with Fanray using either a browser or with a client that supports _MetaWeblog API_, such as [Open Live Writer](http://openlivewriter.org/).
 
-- **Web**: The __Public Site__ is a themed ASP.NET Core MVC app. It utilizes with the _Skinny Controllers, Fact Models and Dumb Views_ principle to make the controllers very light on logic; the views focused mainly on presenting data; and the services centralized with business rules. The __Admin Panel__ leverages on ASP.NET Core Razor Pages, Vue.js and Vuetify.js to provide a _mini-SPAs_ application that is both easily extensible to support extension setting pages.
+- **Web**: The __Public Site__ is a themed ASP.NET Core MVC app. It utilizes the _Skinny Controllers, Fact Models and Dumb Views_ principle to make the controllers very light on logic, the views focused mainly on presenting data, and the services centralized with business rules. The __Admin Panel__ leverages on ASP.NET Core Razor Pages, Vue.js and Vuetify.js to provide a _mini-SPAs_ application that is easily extensible to support extension setting pages.
 
-- **Domain**: It contains a set of services and models. This tier does the heavy lifting of handling business rules, validation, caching, calling repositories for data etc.
+- **Domain**: It contains a set of services and models. This tier does the heavy lifting by handling the business rules, validation, caching, calling repositories for data etc.
 
-- **Data**: It uses EF Core and SQL Server as its default ORM and database. The data tier is built with _Repository Pattern_, therefore you can swap in your own ORM and database of choice.
+- **Data**: It uses EF Core and SQL Server as its default ORM and database. The data tier is built with _Repository Pattern_, thus you can swap in your own ORM and database of choice.
 
 - **Storage**: Fanray stores relational data and JSON data using a relational database. It stores image files using either file system or Azure Blob Storage based on configuration.
