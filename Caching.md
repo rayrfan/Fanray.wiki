@@ -1,6 +1,4 @@
-Caching helps your application's throughput, Fanray uses caching in its [domain](https://github.com/FanrayMedia/Fanray/wiki/Architecture#domain) layer to achieve most flexibility and reuse.
-
-Fanray provides caching through an extension method on the `IDistributedCache` interface. It makes really easy dealing with a common code pattern when working with cache:
+Caching helps your application's throughput, Fanray uses caching in its _domain tier_ to achieve most flexibility and reuse. Fanray provides caching through an extension method on the `IDistributedCache` interface. It makes really easy dealing with a common code pattern when working with cache:
 
 1. You check if your object is in the cache, if cache has it then return it from cache.  
 2. If cache does not have your object, then run some code to get it, from database etc.
