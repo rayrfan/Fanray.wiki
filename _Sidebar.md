@@ -1,6 +1,6 @@
 ## [[Home]]
 
-- [[Getting started]]
+- [[Getting Started]]
 - [[Deploy to Azure]]
 
 ## Using the Blog
