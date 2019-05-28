@@ -22,15 +22,15 @@ You can configure Fanray to save the uploaded files to either file system or Azu
 
 Image resizing is a common requirement but .NET Core currently does not have System.Drawing or something equivalent, so we have to rely on third party libraries.
 
-There are many libraries do the job, I've chosen [ImageSharp](https://github.com/SixLabors/ImageSharp) on the combination of the following factors: speed, library size, output file size and output file quality. I've created a separate repo [DotNetCoreImageResizing](https://github.com/FanrayMedia/DotNetCoreImageResizing) to compare it with Magick.NET, another choice I was using prior to ImageSharp.
+There are many libraries do the job, I've chosen [ImageSharp](https://github.com/SixLabors/ImageSharp) on the combination of the following factors: speed, library size, output file size and output file quality. I've created a [separate repo](https://github.com/FanrayMedia/DotNetCoreImageResizing) to compare it with Magick.NET, another choice I was using prior to ImageSharp.
 
 ## Strategies
 
-I want to briefly mention another approach I've looked at when it comes to image resizing. It is to _resize on demand_, which is done through the image URL by attaching parameters needed to the URL. For example,
+I want to briefly mention another approach I've looked at when it comes to image resizing. The approach is to resize through the image URL by attaching parameters needed to the URL. For example,
 
 - `https://mysite.com/images/200/100/my-pic.jpg`
 - `https://mysite.com/images/my-pic.jpg?w=200`
 
 The resizing doesn’t happen till a request is made to the URL. There are pros and cons with each approach, it all depends on your situation.
 
-With this approach, you only resize when you need to and you can defer a lot of the resizing to a background job to handle. But on the other hand you may need to have extra logic in place for caching and preventing DOS attacks. For instance someone could potentially play around with the image URL parameters to generate more image copies.
+With this approach, you only resize when you need to and you can defer a lot of the resizing to a background job to handle. But on the other hand you may need to have extra logic in place for caching and preventing DOS attacks. For instance someone could potentially play around with the image URL parameters to generate more image copies. Andrew Lock has a [nice post](https://andrewlock.net/using-imagesharp-to-resize-images-in-asp-net-core-part-3-caching) on this topic.
