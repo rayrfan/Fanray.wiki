@@ -13,21 +13,21 @@ A plugin adds a feature to your app that can be turned on or off by activating o
 
 ![](img/Plugins.png)
 
-Let's look at plugin in detail through an example of `ForkMeRibbonPlugin`. Please locate this project and review its code along this guide.
+Let's look at plugin in detail through an example of `ForkMeRibbonPlugin` which display a fork me ribbon at a corner of the website when activated. Please locate this project and review its code along this guide.
 
 ## Plugin Project
 
-To create a plugin, first create a plugin project under `src\Plugins` folder.
+To create a plugin, first create a project under `src\Plugins` folder.
 
 - Inside Visual Studio, go to File menu, select New > Project.
 - Select __ASP.NET Core Web Application__.
 - Input project name, for example "ForkMeRibbonPlugin" > OK.
-- Verify ASP.NET Core 2.1 or later is selected.
+- Verify ASP.NET Core 2.2 or later is selected.
 - Select __Razor Class Library__ > OK.
 
-Open the .csproj file, make sure on the first line, your Sdk type is `Microsoft.NET.Sdk.Razor`, followed by a `TargetFramework` tag with a value `netcoreapp2.2`, update them if they are different.
+Open the .csproj file, make sure the Sdk is `Microsoft.NET.Sdk.Razor` and `TargetFramework` is `netcoreapp2.2`, update them if they are different.
 
-Then copy the following and paste it before the closing `Project` tag, it will copy necessary artifacts from the plugin project into the Fan.WebApp project at build time by MSBuild.
+Then copy the following and paste it before the closing `Project` tag. This will copy necessary artifacts from the plugin project into the `Fan.WebApp` project at build time by MSBuild.
 
 ```xml
   <ItemGroup>
@@ -179,7 +179,7 @@ Notice that the ForkMeRibbon plugin has a wrench icon whereas Shortcodes plugin 
 
 ## Settings Page
 
-When a plugin does have settings as in this case for ForkMeRibbon plugin, a plugin settings page is needed. Create `Manage > Plugins` folders, then create a _Razor Page_ named `ForkMeRibbonSettings.cshtml` as shown below. One thing to note is that at runtime this page will seamlessly become part of the `Fan.WebApp` project's `Manage` folder, which is under authroization protection and for administrators to use only.
+When a plugin does have settings as in this case for ForkMeRibbon plugin, a plugin settings page is needed. Create the `Manage > Plugins` folders and a _Razor Page_ named `ForkMeRibbonSettings.cshtml`. One thing to note is that at runtime this page will seamlessly become part of the `Fan.WebApp` project's `Manage` folder, which is under authroization and only administrators can access.
 
 ![](img/Plugin-Settings-Page.png)
 
@@ -295,7 +295,17 @@ namespace ForkMeRibbon.Manage.Plugins
 
 ## UI Elements
 
-Not all plugin has UI elements, in this example ForkMeRibbon plugin does.
+Not all plugin has UI elements, in this example ForkMeRibbon plugin does. Create a `Components` folder and following three Razor view files.
+
+- `Ribbon.cshtml`: the html output to inject to site layout page.
+- `RibbonStyles.cshtml`: styles to inject to layout's head.
+- `RibbonViewComponents.cshtml`: contains ViewComponents that help return the Razor views.
+
+Go to the _Clarity theme_ and find inside the `Views > Shared` folder there is `_Layout.cshtml` and inside this file you will find the following tag helpers 
+
+- `<plugin-area id="Styles" />`: plugin styles will be injected here.
+- `<plugin-area id="FootContent" />`: plugin html will be injected here.
+- `<plugin-area id="FootScripts" />`: plugin js script will be injected here.
 
 ## Events
 
