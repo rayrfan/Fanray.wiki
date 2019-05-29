@@ -4,7 +4,7 @@ When you upload an image to the blog, your image gets resized and saved as shown
 
 ## Sizes
 
-The number of copies and their sizes are application specific. For example for the blog app, based on your upload image dimension, it may save up to 5 different copies including the original. You can find the specifies in blog app's `ImageService` class.
+The number of copies and their sizes are application specific. For example for the blog app, based on your upload image dimension, it may save up to 5 different copies including the original. You can find the specifics in blog app's `ImageService` class.
 
 - **Small**: 400px
 - **Medium**: 800px

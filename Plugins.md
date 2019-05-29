@@ -27,7 +27,7 @@ To create a plugin, first create a project under `src\Plugins` folder.
 
 Open the .csproj file, make sure the Sdk is `Microsoft.NET.Sdk.Razor` and `TargetFramework` is `netcoreapp2.2`, update them if they are different.
 
-Then copy the following and paste it before the closing `Project` tag. This will copy necessary artifacts from the plugin project into the `Fan.WebApp` project at build time by MSBuild.
+Then copy the following and paste it before the closing `Project` tag. This will copy necessary artifacts from the plugin project into the `Fan.WebApp` project at build time.
 
 ```xml
   <ItemGroup>
@@ -153,7 +153,7 @@ public class ForkMeRibbonPlugin : Plugin
     [Required]
     public string Url { get; set; } = "https://github.com/FanrayMedia/Fanray";
     public ERibbonPosition Position { get; set; } = ERibbonPosition.RightBottom;
-    public bool Fixed { get; set; } = true;
+    public bool Sticky { get; set; } = true;
 
     public string GetPositionString()
     {
@@ -171,7 +171,7 @@ public class ForkMeRibbonPlugin : Plugin
 }
 ```
 
-The `Text`, `Url`, `Position` and `Fixed` are settings for this plugin the user can set. Note the override `SettingsUrl` property, when its value returns a value other than blank or null, the Admin Panel will display the settings icons the user can invoke to update the plugin's settings.
+The `Text`, `Url`, `Position` and `Sticky` are settings for this plugin the user can set. Note the override `SettingsUrl` property, when its value returns a value other than blank or null, the Admin Panel will display the settings icons the user can invoke to update the plugin's settings.
 
 ![](img/Plugins-AdminPanel.png)
 
@@ -295,17 +295,30 @@ namespace ForkMeRibbon.Manage.Plugins
 
 ## UI Elements
 
-Not all plugin has UI elements, in this example ForkMeRibbon plugin does. Create a `Components` folder and following three Razor view files.
+Not all plugins have UI elements, in this example ForkMeRibbon plugin does. Create a `Components` folder and then create the following 2 Razor view files and 1 ViewComponent .cs file.
 
 - `Ribbon.cshtml`: the html output to inject to site layout page.
 - `RibbonStyles.cshtml`: styles to inject to layout's head.
-- `RibbonViewComponents.cshtml`: contains ViewComponents that help return the Razor views.
+- `RibbonViewComponents.cs`: contains ViewComponent classes that return the Razor views.
 
-Go to the _Clarity theme_ and find inside the `Views > Shared` folder there is `_Layout.cshtml` and inside this file you will find the following tag helpers 
+Go to the _Clarity theme_ and find inside the `Views > Shared` folder there is `_Layout.cshtml` and inside this file you will find the following tag helpers.
 
 - `<plugin-area id="Styles" />`: plugin styles will be injected here.
 - `<plugin-area id="FootContent" />`: plugin html will be injected here.
 - `<plugin-area id="FootScripts" />`: plugin js script will be injected here.
 
+Basically, the tag helpers loads the ViewComponents and the ViewComponents load the Razor Views.
+
+![](img/Plugins-Theme.png)
+
+The gh-fork-ribbon.min.css the ForkMeRibbon depends on is inside the `client > dist` folder, it is copied over to Fan.WebApp as part of the build.
+
 ## Events
 
+The goal of a plugin is be non-intrusive and it interacts with the hosting app through events exposed by the host rather than the host calling on the plugin's types.
+
+To demostrate events, let's take a look at the Shortcodes plugin. This plugin looks through a post's html for special codes and interprets those into more complex html elements, such as displaying source code.
+
+Right before the blog renders a post or list of posts it raises a `ModelPreRender<T>` event. The Shortcodes plugin handles these events and interprets codes into html before the post is finally rendered.
+
+![](img/Plugins-Events.png)
