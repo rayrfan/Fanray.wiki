@@ -4,7 +4,7 @@
 - [Plugin Base Class](#plugin-base-class)
 - [Your Plugin Class](#your-plugin-class)
 - [Settings Page](#settings-page)
-- [UI Elements](#ui-elements)
+- [Plugin UI](#plugin-ui)
 - [Events](#events)
 
 ## Overview
@@ -293,7 +293,7 @@ namespace ForkMeRibbon.Manage.Plugins
 }
 ```
 
-## UI Elements
+## Plugin UI
 
 Not all plugins have UI elements, in this example ForkMeRibbon plugin does. Create a `Components` folder and then create the following 2 Razor view files and 1 ViewComponent .cs file.
 

@@ -3,6 +3,7 @@
 - [Widget Manifest File](#widget-manifest-file)
 - [Widget Class](#widget-class)
 - [Settings Page](#settings-page)
+- [Widget UI](#widget-ui)
 - [Widget Areas](#widget-areas)
 
 ## Overview
@@ -208,9 +209,25 @@ namespace BlogTags.Manage.Widgets
 }
 ```
 
+## Widget UI
+
+Every widget has UI, they are implemented with ViewComponent. Create a `Components` folder and then create the following a Razor view file and a ViewComponent .cs file.
+
+- `BlogTags.cshtml`: the html to display on the website.
+- `BlogTagsViewComponent.cs`: the view component that return the view.
+
+On the Clarity theme's layout and post page, you will find the following tag helpers respectively.
+
+- `<widget-area id="blog-sidebar1" />`
+- `<widget-area id="blog-after-post" />`
+
+The tag helpers will load the each widget's view component and the view component will load the Razor view.
+
+![](img\Widgets-Theme.png)
+
 ## Widget Areas
 
-Widget areas work together with themes, what areas show up depends on the current theme's **theme.json** file. For example, with Clarity theme being current theme, in Admin Panel > Widgets page you would see the following.
+So, widget areas work together with themes, and what widget areas show up depends on the current theme's **theme.json** file. For example, with the Clarity theme, in Admin Panel > Widgets page you would see the following.
 
 ![](img/Admin-Widgets.png)
 
@@ -249,7 +266,7 @@ The system-defined areas include the following.
 
 ### Theme-defined widget areas
 
-The System Defined areas try to cover common scenarios, but designers have the freedom to create whatever widget areas they want and place these anywhere they want.  
+While System Defined areas try to cover common scenarios, designers have the freedom to create whatever widget areas they want and place these anywhere they want.  
 
 To do this just add your area to the `widgetAreas` array by giving an `id` and `name` like this,
 
