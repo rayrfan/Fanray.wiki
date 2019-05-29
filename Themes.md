@@ -4,8 +4,6 @@
 - [Views](#views)
 - [Client](#client)
 
-Fanray makes it really easy to create themes. Let's take a look the default theme _Clarity_ as an example.
-
 ## Theme Project
 
 A theme project is really just a Razor Class Library. Create a theme under `scr\Themes` folder with these steps.
@@ -42,7 +40,7 @@ Then copy the following and paste it before the closing `Project` tag. This will
 
 ## Theme Manifest File
 
-Each theme requires a manifest file called `theme.json` to be at the root of the theme project. The system loads the theme based on this file, here is Clarity's manifest file.
+Each theme requires a manifest file called `theme.json` to be at the root of the theme project. The system loads the theme based on this file, here is the default theme Clarity's manifest file.
 
 ```json
 {
