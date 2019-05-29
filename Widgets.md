@@ -1,7 +1,5 @@
 A widget is a piece of UI that displays inside widget areas normally surround the main contents of a website. They are frequently seen on applications such as CMS, Blog and eCommerce. Develop a widget when you want to show a visual element that user can drag and drop between widget areas. Widget areas are either system defined or custom defined by theme designers.
 
-![](img/Widgets.png)
-
 ## Concepts
 
 ### Widget
@@ -43,26 +41,51 @@ Below is the markup you'd see on a site theme that represents a widget area.  It
 A widget is a class that derives from the `Widget` base class.
 
 ```c#
+/// <summary>
+/// Widget base class.
+/// </summary>
+public class Widget : Extension
+{
     /// <summary>
-    /// A widget.
+    /// Id of the widget instance.
     /// </summary>
-    public class Widget : Extension
+    public int Id { get; set; }
+    /// <summary>
+    /// The id of the area the widget instance resides in.
+    /// </summary>
+    public string AreaId { get; set; }
+    /// <summary>
+    /// Widget title (optional). 
+    /// </summary>
+    /// <remarks>
+    /// The title can be left blank and if so the html will not emit for the title.
+    /// </remarks>
+    public string Title { get; set; }
+}
+```
+
+The base class provides common properties shared by all widgets. Widgets are persisted as JSON and saved in the Core_Meta table, the `Id` property is the id of a row in this table. Widgets must live inside a Widget Area, the `AreaId` is the id of that area, it is a string. And all widgets have a title, this is displayed on top of the widget and part of all widget settings. Your derived widget class should have properties specific to your widget.
+
+For example, `BlogTagsWidget` has additional properties it requires for displaying blog tags. Notice the data annotation attribute is used for validation of its property when user updates the widget's settings.
+
+```c#
+public class BlogTagsWidget : Widget
+{
+    public BlogTagsWidget()
     {
-        /// <summary>
-        /// Id of the widget instance.
-        /// </summary>
-        public int Id { get; set; }
-        /// <summary>
-        /// The id of the area the widget instance resides in.
-        /// </summary>
-        public string AreaId { get; set; }
-        /// <summary>
-        /// Widget title (optional). 
-        /// </summary>
-        /// <remarks>
-        /// The title can be left blank and if so the html will not emit for the title.
-        /// </remarks>
-        public string Title { get; set; }
+        Title = "Tags";
     }
+
+    /// <summary>
+    /// Maximum number of tags displayed. Default 100, range must be between 1 and 10,000.
+    /// </summary>
+    [Range(1, 10000, ErrorMessage = "Value for {0} must be between {1} and {2}.")]
+    public int MaxTagsDisplayed { get; set; } = 100;
+
+    /// <summary>
+    /// Whether to show post count.
+    /// </summary>
+    public bool ShowPostCount { get; set; } = true;
+}
 ```
 

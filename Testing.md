@@ -2,7 +2,7 @@
 
 > Tip: To better understand the code, first get an overview on the design, then go over the tests as they describe how the system should behave.
 
-I try to write most of my tests in the same fashion as if I were writing business specifications. For example, `User_can_drag_a_widget_from_an_area_to_another_area` is a test for the `WidgetService` class, the test name is a sentence that explains a business rule. For the test implementations, I use Given, When, Then pattern which is similar to the Arrange, Act, Assert pattern. For this test in the Given stage I first load up any test data needed by the test in the in-memory database.
+Test names are written in a fashion as if they were business specs. For example, `User_can_drag_a_widget_from_an_area_to_another_area` is a test case for the `WidgetService` class, the test name is a sentence with its words connected by unserscores that explains a business rule. For the test implementations, the Given, When, Then pattern is used which is similar to the Arrange, Act, Assert pattern. For this test, in the _Given_ stage it sets up any test data needed by the test in the in-memory database. The _When_ stage perform the action indicated by the test name, followed by the _Then_ stage to verify assertions.
 
 ```c#
 [Fact]
