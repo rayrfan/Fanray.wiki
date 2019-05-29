@@ -315,10 +315,10 @@ The gh-fork-ribbon.min.css the ForkMeRibbon depends on is inside the `client > d
 
 ## Events
 
-The goal of a plugin is be non-intrusive and it interacts with the hosting app through events exposed by the host rather than the host calling on the plugin's types.
+The goal of a plugin is to be non-intrusive, it interacts with the hosting app through events exposed by the host rather than the host calling on the plugin's types.
 
-To demostrate events, let's take a look at the Shortcodes plugin. This plugin looks through a post's html for special codes and interprets those into more complex html elements, such as displaying source code.
+To demostrate events, let's take a look at the Shortcodes plugin. This plugin looks through a post's html for special codes and interprets those into more complex html elements, such as displaying source code etc.
 
-Right before the blog renders a post or list of posts it raises a `ModelPreRender<T>` event. The Shortcodes plugin handles these events and interprets codes into html before the post is finally rendered.
+Right before the blog renders a post or list of posts it raises a `ModelPreRender<T>` event. The Shortcodes plugin handles these events and massages the html before the post is finally rendered out to the client.
 
 ![](img/Plugins-Events.png)
