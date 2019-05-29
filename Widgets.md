@@ -223,7 +223,7 @@ On the Clarity theme's layout and post page, you will find the following tag hel
 
 The tag helpers will load the each widget's view component and the view component will load the Razor view.
 
-![](img\Widgets-Theme.png)
+![](img/Widgets-Theme.png)
 
 ## Widget Areas
 
