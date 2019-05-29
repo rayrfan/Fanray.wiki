@@ -25,7 +25,7 @@ To create a plugin, first create a project under `src\Plugins` folder.
 - Verify ASP.NET Core 2.2 or later is selected.
 - Select __Razor Class Library__ > OK.
 
-Open the .csproj file, make sure the Sdk is `Microsoft.NET.Sdk.Razor` and `TargetFramework` is `netcoreapp2.2`, update them if they are different.
+Open the .csproj file, make sure the __Sdk__ is `Microsoft.NET.Sdk.Razor` and __TargetFramework__ is `netcoreapp2.2`, update them if they are different.
 
 Then copy the following and paste it before the closing `Project` tag. This will copy necessary artifacts from the plugin project into the `Fan.WebApp` project at build time.
 
@@ -301,7 +301,7 @@ Not all plugins have UI elements, in this example ForkMeRibbon plugin does. Crea
 - `RibbonStyles.cshtml`: styles to inject to layout's head.
 - `RibbonViewComponents.cs`: contains ViewComponent classes that return the Razor views.
 
-Go to the _Clarity theme_ and find inside the `Views > Shared` folder there is `_Layout.cshtml` and inside this file you will find the following tag helpers.
+Go to the _Clarity theme_ and inside the `Views > Shared` folder there is `_Layout.cshtml` and inside this file you will find the following tag helpers.
 
 - `<plugin-area id="Styles" />`: plugin styles will be injected here.
 - `<plugin-area id="FootContent" />`: plugin html will be injected here.
