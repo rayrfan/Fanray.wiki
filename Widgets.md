@@ -2,6 +2,7 @@
 - [Widget Project](#widget-project)
 - [Widget Manifest File](#widget-manifest-file)
 - [Widget Class](#widget-class)
+- [Settings Page](#settings-page)
 - [Widget Areas](#widget-areas)
 
 ## Overview
@@ -116,7 +117,7 @@ public class BlogTagsWidget : Widget
 }
 ```
 
-## Setting Page
+## Settings Page
 
 Every widget has a settings page. Create the `Manage > Widgets` folders and a _Razor Page_ named `BlogTagsEdit.cshtml`. One thing to note is that at runtime this page will seamlessly become part of the `Fan.WebApp` project's `Manage` folder, which is under authroization and only administrators can access.
 

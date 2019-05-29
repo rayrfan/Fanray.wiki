@@ -74,7 +74,7 @@ Go find and open `Clarity > Views > Shared > _Layout.cshtml`, you will see `<wid
 
 The Clarity theme uses two widget areas, `blog-sidebar1` and `blog-after-post` intended display widgets on a sidebar and after a blog post. I say "intended" because the area names are purely suggestive and each widget area renders a `div` html, the deisnger can really choose to use or place them anywhere on her theme.
 
-There are two kinds of widget areas, __System Defined__ and __Theme Defined__. Clarity is using two Sytem Defined widget areas, for more info on these see [Widgets page](https://github.com/FanrayMedia/Fanray/wiki/Widgets#widget-area). Basically, using System Defined areas has the advantage of maintaining existing widgets when user switches to a different theme. The System Defined areas try to cover common scenarios, but designers have the freedom to create whatever widget areas they want and place these anywhere they want.  
+There are two kinds of widget areas, __System Defined__ and __Theme Defined__. Clarity is using two Sytem Defined widget areas, for more info on these see [Widgets page](https://github.com/FanrayMedia/Fanray/wiki/Widgets#system-defined-widget-areas). Basically, using System Defined areas has the advantage of maintaining existing widgets when user switches to a different theme. The System Defined areas try to cover common scenarios, but designers have the freedom to create whatever widget areas they want and place these anywhere they want.  
 
 To do this just add your area to the `widgetAreas` array by giving an `id` and `name` like this,
 
