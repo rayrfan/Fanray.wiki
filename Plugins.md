@@ -179,11 +179,11 @@ Notice that the ForkMeRibbon plugin has a wrench icon whereas Shortcodes plugin 
 
 ## Settings Page
 
-When a plugin does have settings as in this case for ForkMeRibbon plugin, a plugin settings page is needed. Create `Manage > Plugins` folders, then create a _Razor Page_ named `ForkMeRibbonSettings.cshtml` as shown below.
+When a plugin does have settings as in this case for ForkMeRibbon plugin, a plugin settings page is needed. Create `Manage > Plugins` folders, then create a _Razor Page_ named `ForkMeRibbonSettings.cshtml` as shown below. One thing to note is that at runtime this page will seamlessly become part of the `Fan.WebApp` project's `Manage` folder, which is under authroization protection and for administrators to use only.
 
 ![](img/Plugin-Settings-Page.png)
 
-Here is the `ForkMeRibbonSettings.cshtml` page in its entirety. The page contains a simple Vue.js component named `ext-settings`, you can name this whatever you like. The component contains other Vuetify.js form components for user to input the plugin settings.  Upon clicking on the Save button, the plugin's settings are persisted to the data source.
+Here is the `ForkMeRibbonSettings.cshtml` page in its entirety. The page contains a simple Vue.js component named `ext-settings`, you can name this whatever you like. The component contains other Vuetify.js form components for user to input the plugin settings.  
 
 ```html
 @page
@@ -245,6 +245,51 @@ Here is the `ForkMeRibbonSettings.cshtml` page in its entirety. The page contain
             },
         });
     </script>
+}
+```
+
+Upon clicking on the Save button, the plugin's settings are persisted to the data source. Here the code for `ForkMeRibbonSettings.cshtml.cs`.
+
+```c#
+namespace ForkMeRibbon.Manage.Plugins
+{
+    public class ForkMeRibbonSettingsModel : PageModel
+    {
+        protected readonly IPluginService pluginService;
+        public ForkMeRibbonSettingsModel(IPluginService pluginService)
+        {
+            this.pluginService = pluginService;
+        }
+
+        public string ExtJson { get; set; }
+        public string PositionsJson { get; set; }
+        public ERibbonPosition Position { get; set; }
+
+        public async Task OnGet(int pluginId)
+        {
+            var plugin = (ForkMeRibbonPlugin)await pluginService.GetExtensionAsync(pluginId);
+            ExtJson = JsonConvert.SerializeObject(plugin);
+
+            var positionList = new List<string>();
+            foreach (var display in Enum.GetValues(typeof(ERibbonPosition)))
+            {
+                positionList.Add(display.ToString());
+            }
+            PositionsJson = JsonConvert.SerializeObject(positionList);
+            Position = plugin.Position;
+        }
+
+        public async Task<IActionResult> OnPostAsync([FromBody]ForkMeRibbonPlugin plugin)
+        {
+            if (ModelState.IsValid)
+            {
+                await pluginService.UpdatePluginAsync(plugin);
+                return new JsonResult("Plugin settings updated.");
+            }
+
+            return BadRequest("Failed to update plugin settings.");
+        }
+    }
 }
 ```
 
