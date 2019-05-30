@@ -213,8 +213,65 @@ namespace BlogTags.Manage.Widgets
 
 Every widget has UI, they are implemented with ViewComponent. Create a `Components` folder and then create the following a Razor view file and a ViewComponent .cs file.
 
-- `BlogTags.cshtml`: the html to display on the website.
-- `BlogTagsViewComponent.cs`: the view component that return the view.
+The `BlogTags.cshtml` is the html to display on the website.
+
+```html
+@using Fan.Blog.Models
+@using BlogTags
+@model Tuple<IEnumerable<Tag>, BlogTagsWidget>
+@{
+    var tags = Model.Item1;
+    var widget = Model.Item2;
+}
+
+<div class="widget">
+    @if (!widget.Title.IsNullOrEmpty())
+    {
+        <h4 class="widget-header">@widget.Title</h4>
+    }
+    <div class="widget-body">
+        <ul class="blog-tags">
+            @foreach (var t in tags)
+            {
+                <li>
+                    <a class="tag" rel="tag" title="@t.Description" href="@t.RelativeLink" style="background-color:@t.Color;">@t.Title</a>
+                    @if (widget.ShowPostCount)
+                    {
+                        <span class="tag-post-count">@t.Count</span>
+                    }
+                </li>
+            }
+        </ul>
+    </div>
+</div>
+```
+
+The `BlogTagsViewComponent.cs` is the view component that return the view.
+
+```c#
+namespace BlogTags.Components
+{
+    /// <summary>
+    /// The BlogTags view component.
+    /// </summary>
+    public class BlogTagsViewComponent : ViewComponent
+    {
+        private readonly ITagService _tagSvc;
+        public BlogTagsViewComponent(ITagService tagService)
+        {
+            _tagSvc = tagService;
+        }
+
+        public async Task<IViewComponentResult> InvokeAsync(Widget widget)
+        {
+            var blogTagsWidget = (BlogTagsWidget)widget;
+            var tags = (await _tagSvc.GetAllAsync()).Where(t => t.Count > 0).Take(blogTagsWidget.MaxTagsDisplayed);
+
+            return View("~/Components/BlogTags.cshtml", new Tuple<IEnumerable<Tag>, BlogTagsWidget>(tags, blogTagsWidget));
+        }
+    }
+}
+```
 
 On the Clarity theme's layout and post page, you will find the following tag helpers respectively.
 
