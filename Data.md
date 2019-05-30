@@ -53,6 +53,6 @@ There is only one DbContext in the entire solution called `FanDbContext` which l
 
 The migrations are inside the Migrations folder in the Fan project. There is one migration per release, for example next release will be v1.1 therefore you will two migrations there `FanV1` and `FanV1_1`, along with `FanDbContextModelSnapshot` there. For more information on how to work with EF Core migrations, please see the README.md inside that folder.
 
-![](img/Fanray-db.png)
+![](img/Fanray-db-schema.png)
 
 The data access tier uses Repository Pattern, it provides a `IRepository<T>` interface and `EntityRepository<T>` base class that implements that interface with default implementations on common CRUD operations. Each individual repository can override these methods and provide additional methods.
