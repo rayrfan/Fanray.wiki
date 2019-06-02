@@ -1,20 +1,78 @@
 - [Overview](#overview)
+- [Widget Areas](#widget-areas)
 - [Widget Project](#widget-project)
 - [Widget Manifest File](#widget-manifest-file)
 - [Widget Class](#widget-class)
-- [Settings Page](#settings-page)
+- [Widget Settings](#widget-settings)
 - [Widget UI](#widget-ui)
-- [Widget Areas](#widget-areas)
 
 ## Overview
 
 A widget is a piece of UI displayed inside a widget area, the widget areas normally surround the main contents of a website, such as a sidebar etc. Widgets are frequently seen on CMS, Blog and eCommerce applications. Develop a widget when you want to show a visual element that user can drag and drop between widget areas.
 
-A widget is consited of four things: the __view__, __settings__, __widget class__ and __manifest file__.
+A widget is consited of four things: the __UI__, __settings__, __widget class__ and __manifest file__. Let's look at widget in details through an example of the `BlogTags` widget.
 
 ![](img/Widget-Project.png)
 
-Let's look at widget in details through an example of the `BlogTags` widget.
+But since widget lives inside a widget area, let's first talk about Widget Areas before we delve into how to create a widget.
+
+## Widget Areas
+
+Widget areas are containers of widgets that normally surround your main contents on the website. So, widget areas work together with themes, and where they actually show up depends on your theme's **theme.json**. For example, with the default Clarity theme, in the Admin Panel > Widgets page you would see the following.
+
+![](img/Admin-Widgets.png)
+
+There are two widget areas on the right, Blog Sidebar and Blog After Post Content. This is because the Clarity theme has the following in its manifest file,
+
+```json
+  "widgetAreas": [
+    {
+      "id": "blog-sidebar1",
+      "name": "Blog Sidebar"
+    },
+    {
+      "id": "blog-after-post",
+      "name": "Blog After Post Content"
+    }
+  ]
+```
+
+There are two kinds of widget areas, __System Defined__ and __Theme Defined__.
+
+### System-defined widget areas
+
+The system pre-defines a set of areas for commonly used scenarios, such as sidebars, footers etc.  When themes use these predefined areas, they have the advantage of maintaining the areas' existing widgets when user switches themes.  
+
+The system-defined areas include the following.  
+
+- **blog-sidebar1** intends to be the primary sidebar when theme has only 1 sidebar
+- **blog-sidebar2** intends to be the secondary sidebar when theme supports 2 sidebars
+- **blog-before-post** intends to show up before a single blog post
+- **blog-after-post** intends to show up after a single blog post
+- **blog-before-post-list** intends to show up before a list of blog post, like on the index page
+- **blog-after-post-list** intends to show up after a list of blog post, like on the index page
+- **footer1** site footer
+- **footer2** when site footer has two columns
+- **footer3** when site footer has three columns
+
+### Theme-defined widget areas
+
+While System Defined areas try to cover common scenarios, designers have the freedom to create whatever widget areas they want and place these anywhere they want.  
+
+To do this just add your area to the `widgetAreas` array by giving an `id` and `name` like this,
+
+```json
+    {
+      "id": "my-area",
+      "name": "My area."
+    }
+```
+
+Then you can place it anywhere you want on the theme views, like this `<widget-area id="my-area" />`. Once the site is launched the system will register your new area.
+
+But be aware 1. once your widget area is registered with the system with the id you give, any update to the id will yield a new area; 2. if the user switches to a different theme, the Theme Defined widgets will not be carried over to the new theme.
+
+Note, the area names are purely suggestive and each widget area renders a `div` html, the deisnger can really choose to use or place them anywhere on her theme.
 
 ## Widget Project
 
@@ -122,7 +180,7 @@ public class BlogTagsWidget : Widget
 }
 ```
 
-## Settings Page
+## Widget Settings
 
 Every widget has a settings page. Create the `Manage > Widgets` folders and a _Razor Page_ named `BlogTagsEdit.cshtml`. One thing to note is that at runtime this page will seamlessly become part of the `Fan.WebApp` project's `Manage` folder, which is under authroization and only administrators can access.
 
@@ -285,61 +343,3 @@ On the Clarity theme's layout and post page, you will find the following tag hel
 The tag helpers will load the each widget's view component and the view component will load the Razor view.
 
 ![](img/Widgets-Theme.png)
-
-## Widget Areas
-
-So, widget areas work together with themes, and what widget areas show up depends on the current theme's **theme.json** file. For example, with the Clarity theme, in Admin Panel > Widgets page you would see the following.
-
-![](img/Admin-Widgets.png)
-
-There are two widget areas on the right, Blog Sidebar and Blog After Post Content. This is because the Clarity theme has the following in its manifest file,
-
-```json
-  "widgetAreas": [
-    {
-      "id": "blog-sidebar1",
-      "name": "Blog Sidebar"
-    },
-    {
-      "id": "blog-after-post",
-      "name": "Blog After Post Content"
-    }
-  ]
-```
-
-There are two kinds of widget areas, __System Defined__ and __Theme Defined__.
-
-### System-defined widget areas
-
-The system pre-defines a set of areas for commonly used scenarios, such as sidebars, footers etc.  When themes use these predefined areas, they have the advantage of maintaining the areas' existing widgets when user switches themes.  
-
-The system-defined areas include the following.  
-
-- **blog-sidebar1** intends to be the primary sidebar when theme has only 1 sidebar
-- **blog-sidebar2** intends to be the secondary sidebar when theme supports 2 sidebars
-- **blog-before-post** intends to show up before a single blog post
-- **blog-after-post** intends to show up after a single blog post
-- **blog-before-post-list** intends to show up before a list of blog post, like on the index page
-- **blog-after-post-list** intends to show up after a list of blog post, like on the index page
-- **footer1** site footer
-- **footer2** when site footer has two columns
-- **footer3** when site footer has three columns
-
-### Theme-defined widget areas
-
-While System Defined areas try to cover common scenarios, designers have the freedom to create whatever widget areas they want and place these anywhere they want.  
-
-To do this just add your area to the `widgetAreas` array by giving an `id` and `name` like this,
-
-```json
-    {
-      "id": "my-area",
-      "name": "My area."
-    }
-```
-
-Then you can place it anywhere you want on the theme views, like this `<widget-area id="my-area" />`. Once the site is launched the system will register your new area.
-
-But be aware 1. once your widget area is registered with the system with the id you give, any update to the id will yield a new area; 2. if the user switches to a different theme, the Theme Defined widgets will not be carried over to the new theme.
-
-Note, the area names are purely suggestive and each widget area renders a `div` html, the deisnger can really choose to use or place them anywhere on her theme.
