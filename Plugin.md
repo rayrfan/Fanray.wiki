@@ -3,7 +3,7 @@
 - [Plugin Manifest File](#plugin-manifest-file)
 - [Plugin Base Class](#plugin-base-class)
 - [Your Plugin Class](#your-plugin-class)
-- [Settings Page](#settings-page)
+- [Plugin Settings](#plugin-settings)
 - [Plugin UI](#plugin-ui)
 - [Events](#events)
 
@@ -13,7 +13,9 @@ A plugin adds a feature to your app that can be turned on or off by activating o
 
 ![](img/Plugins.png)
 
-Let's look at plugin in detail through an example of `ForkMeRibbonPlugin` which display a fork me ribbon at a corner of the website when activated. Please locate this project and review its code along this guide.
+A plugin is consisted of the following: __Manifest file__, __Plugin class__, __UI__, __Settings__ and __Event handlers__, note the last 3 items UI, Settings and Event handlers are optional and not all plugins have them. Let's take a good at two plugins `ForkMeRibbon` and `Shortcodes` as examples.
+
+![](img/Plugin-Project.png)
 
 ## Plugin Project
 
@@ -177,7 +179,7 @@ The `Text`, `Url`, `Position` and `Sticky` are settings for this plugin the user
 
 Notice that the ForkMeRibbon plugin has a wrench icon whereas Shortcodes plugin not, that is because Shortcodes plugin currently does not have any settings, it is either on or off.
 
-## Settings Page
+## Plugin Settings
 
 When a plugin does have settings as in this case for ForkMeRibbon plugin, a plugin settings page is needed. Create the `Manage > Plugins` folders and a _Razor Page_ named `ForkMeRibbonSettings.cshtml`. One thing to note is that at runtime this page will seamlessly become part of the `Fan.WebApp` project's `Manage` folder, which is under authroization and only administrators can access.
 
