@@ -10,7 +10,11 @@
 
 A widget is a piece of UI displayed inside a widget area, the widget areas normally surround the main contents of a website, such as a sidebar etc. Widgets are frequently seen on CMS, Blog and eCommerce applications. Develop a widget when you want to show a visual element that user can drag and drop between widget areas.
 
-Let's look at widget in detail through an example of a widget `BlogTags`.
+A widget is consited of four things: the __view__, __settings__, __widget class__ and __manifest file__.
+
+![](img/Widget-Project.png)
+
+Let's look at widget in details through an example of the `BlogTags` widget.
 
 ## Widget Project
 
