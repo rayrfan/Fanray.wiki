@@ -182,15 +182,13 @@ public class BlogTagsWidget : Widget
 
 ## Widget Settings
 
-Every widget has a settings page. Create the `Manage > Widgets` folders and a _Razor Page_ named `BlogTagsEdit.cshtml`. One thing to note is that at runtime this page will seamlessly become part of the `Fan.WebApp` project's `Manage` folder, which is under authroization and only administrators can access.
+Every widget has a settings page. Create the `Manage > Widgets` folders and a _Razor Page_ named `BlogTagsSettings.cshtml`. One thing to note is that at runtime this page will seamlessly become part of the `Fan.WebApp` project's `Manage` folder, which is under authroization and only administrators can access.
 
-![](img/Widget-Settings-Page.png)
-
-Here is the `BlogTagsEdit.cshtml` page in its entirety. The page contains a simple Vue.js component named `edit-widget`, you can name this whatever you like. The component contains other Vuetify.js form components for user to input the widget settings.  
+Here is the `BlogTagsSettings.cshtml` page in its entirety. The page contains a simple Vue.js component named `edit-widget`, you can name this whatever you like. The component contains other Vuetify.js form components for user to input the widget settings.  
 
 ```html
 @page
-@model BlogTags.Manage.Widgets.BlogTagsEditModel
+@model BlogTags.Manage.Widgets.BlogTagsSettingsModel
 @{
     ViewData["Title"] = "BlogTags Widget Settings";
     Layout = "_SettingsLayout";
@@ -221,7 +219,7 @@ Here is the `BlogTagsEdit.cshtml` page in its entirety. The page contains a simp
             }),
             methods: {
                 save() {
-                    axios.post('/widgets/BlogTagsEdit', this.widget, this.$root.headers)
+                    axios.post('/widgets/BlogTagsSettings', this.widget, this.$root.headers)
                         .then(resp => this.$root.onExtSettingsUpdated({
                             title: this.widget.title,
                             widgetId: this.widget.id,
@@ -236,15 +234,15 @@ Here is the `BlogTagsEdit.cshtml` page in its entirety. The page contains a simp
 }
 ```
 
-Upon clicking on the Save button, the widget's settings are persisted to the data source. Here the code for `BlogTagsEdit.cshtml.cs`.
+Upon clicking on the Save button, the widget's settings are persisted to the data source. Here the code for `BlogTagsSettings.cshtml.cs`.
 
 ```c#
 namespace BlogTags.Manage.Widgets
 {
-    public class BlogTagsEditModel : PageModel
+    public class BlogTagsSettingsModel : PageModel
     {
         protected readonly IWidgetService widgetService;
-        public BlogTagsEditModel(IWidgetService widgetService)
+        public BlogTagsSettingsModel(IWidgetService widgetService)
         {
             this.widgetService = widgetService;
         }

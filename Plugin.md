@@ -183,8 +183,6 @@ Notice that the ForkMeRibbon plugin has a wrench icon whereas Shortcodes plugin 
 
 When a plugin does have settings as in this case for ForkMeRibbon plugin, a plugin settings page is needed. Create the `Manage > Plugins` folders and a _Razor Page_ named `ForkMeRibbonSettings.cshtml`. One thing to note is that at runtime this page will seamlessly become part of the `Fan.WebApp` project's `Manage` folder, which is under authroization and only administrators can access.
 
-![](img/Plugin-Settings-Page.png)
-
 Here is the `ForkMeRibbonSettings.cshtml` page in its entirety. The page contains a simple Vue.js component named `ext-settings`, you can name this whatever you like. The component contains other Vuetify.js form components for user to input the plugin settings.  
 
 ```html

@@ -26,7 +26,7 @@
 - [[Image Resizing]]
 - [[Logging]]
 - [[MetaWeblog API]]
-- [[Plugins]]
+- [[Plugin]]
 - [[Responsive Images]]
 - [[Settings]]
 - [[Storage]]
