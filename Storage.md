@@ -1,19 +1,15 @@
-Your uploaded images are resized and then saved in one of two places either on the file system or Azure Blob Storage.
-
-If you want to have as few external services as possible or one day zip up your website and have all images that come with it, use the file system.  But if you want these images off to a separate domain, I recommend Azure Blob Storage.
-
-The choice can be configured in the appsettings.json
+Your uploaded images are saved in one of two places either on the File System or Azure Blob Storage. This choice can be configured in the `appsettings.json`.
 
 ```javascript
- "AppSettings": { 
+ "AppSettings": {
    // Media file storage, "FileSystem" or "AzureBlob" 
    // "FileSystem": the files uploaded will be stored on the file system 
    // "AzureBlob": the files uploaded will be stored in Azure Blob Storage 
-   "MediaStorageType": "FileSystem", 
+   "MediaStorageType": "FileSystem",
    // File upload folder 
    // For FileSystem, it's a folder created in wwwroot 
    // For AzureBlob, it's a container created in your Azure storage account 
-   "MediaContainerName": "media" 
+   "MediaContainerName": "media"
  },
  "ConnectionStrings": {
     // Azure Blob Storage connection string
@@ -26,4 +22,10 @@ The choice can be configured in the appsettings.json
   },
 ```
 
-One tool you need to experiment Blob Storage is to download the Storage Emulator and Explorer, see the link above.
+If you use File System, all files will be saved in the `wwwroot > media` folder. 
+
+You can experiment Blob Storage locally by using a free Microsoft tool [Azure Storage Explorer](https://azure.microsoft.com/en-us/features/storage-explorer/).
+
+The specific path structure is application specific. For the Blog application, it uses the following convention `{app}/{year}/{month}/{sizePath}`, for example `https://localhost:44381/media/blog/2019/06/md/autumn.jpg`.
+
+The file name preserves the original file name, and if there is file name collision a new file name is created by attaching hyphen and a number, see [[SEO Friendly URLs]] for details.
