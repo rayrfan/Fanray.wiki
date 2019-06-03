@@ -5,15 +5,15 @@
 
 ## Azure App Services
 
-Azure provides many options to run a web application, you can choose whatever works for you. I use Azure App Services and my setup is like this.
+Azure provides many options to run a web application, you can choose whatever works for you. I use Azure App Services and here is my setup.
 
 ![](img/Deployment.png)
 
-App Services provide the ability to create Deployment Slots. I have a Production and a Staging slot, and each has their own SQL Database. I mostly deploy from GibHub but sometimes from Visual Studio too.  Here is my workflow.
+App Services provide the ability to create Deployment Slots. I have a Production and a Staging slot, and each has their own SQL Database. I mostly deploy from GibHub but sometimes from Visual Studio too.  My workflow is like this.
 
 I develop and test locally using Visual Studio > I push my commits to GitHub > GitHub automatically deploys my changes to the Staging slot > If everything works right, I swap Production and Staging.
 
-On the other hand if I encounter an issue after deploying to Staging, I may make an attempted fix locally > Then I deploy direct from Visual Studio to Staging for a quick test.
+On the other hand if I encounter an issue after deploying to Staging, I develop a fix locally > Then I deploy the attempted fix directly from Visual Studio to Staging for a quick test.
 
 ## Create Resources
 

@@ -7,7 +7,7 @@
 
 ## Overview
 
-Designers can fully customize Fanray's public facing through a theme. A theme consists of __client artifacts__ i.e. CSS, images, JavaScript etc. and a set of __Razor Views__ and the __Manifest file__. Let's take a look at the default Clarity theme.
+Designers can fully customize Fanray's public facing site through a theme. A theme consists of __client artifacts__ i.e. CSS, images, JavaScript etc., a set of __Razor Views__ and a __manifest file__. Let's take a look at the default _Clarity_ theme.
 
 ![](img/Theme-Project.png)
 
