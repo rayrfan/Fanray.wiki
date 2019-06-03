@@ -34,7 +34,15 @@ After creating these two resources, add your Application Insights Instrumentatio
 
 ## Deployment
 
-There are many ways to deploy to Azure, you can do it from Visual Studio or GitHub among other ways, see the following links for more info. After deployment, launch your site and you should see the blog setup page show up.
+There are many ways to deploy your code to Azure, here is my setup.
+
+![](img/Deployment.png)
+
+I develop locally using Visual Studio > I push my commits to GitHub > GitHub deploys my changes to a Staging slot of my Azure AppService > If everything goes right, I swap Production and Staging.
+
+On the other hand if I encounter an issue or want to test something quick, I deploy direct from Visual Studio to Staging.
+
+Here are a couple of articles for your references.
 
 - [Publish a Web app to Azure App Service using Visual Studio
 ](https://docs.microsoft.com/en-us/visualstudio/deployment/quickstart-deploy-to-azure?view=vs-2019)
