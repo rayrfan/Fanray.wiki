@@ -1,7 +1,19 @@
+- [Azure App Services](#azure-app-services)
 - [Create Resources](#create-resources)
 - [Connection String](#connection-string)
 - [Additional Resources](#additional-resources)
-- [Deployment](#deployment)
+
+## Azure App Services
+
+Azure provides many options to run a web application, you can choose whatever works for you. I use Azure App Services and my setup is like this.
+
+![](img/Deployment.png)
+
+App Services provide the ability to create Deployment Slots. I have a Production and a Staging slot, and each has their own SQL Database. I mostly deploy from GibHub but sometimes from Visual Studio too.  Here is my workflow.
+
+I develop and test locally using Visual Studio > I push my commits to GitHub > GitHub automatically deploys my changes to the Staging slot > If everything works right, I swap Production and Staging.
+
+On the other hand if I encounter an issue after deploying to Staging, I may make an attempted fix locally > Then I deploy direct from Visual Studio to Staging for a quick test.
 
 ## Create Resources
 
@@ -31,19 +43,3 @@ Fanray can use Azure Blob storage to store uploaded files and log to Application
 After creating these two resources, add your Application Insights Instrumentation Key and Blob storage connection string to your App Service App settings.
 
 ![](img/Azure-blob-connstr-appinsights-key.png)
-
-## Deployment
-
-There are many ways to deploy your code to Azure, here is my setup.
-
-![](img/Deployment.png)
-
-I develop locally using Visual Studio > I push my commits to GitHub > GitHub deploys my changes to a Staging slot of my Azure AppService > If everything goes right, I swap Production and Staging.
-
-On the other hand if I encounter an issue or want to test something quick, I deploy direct from Visual Studio to Staging.
-
-Here are a couple of articles for your references.
-
-- [Publish a Web app to Azure App Service using Visual Studio
-](https://docs.microsoft.com/en-us/visualstudio/deployment/quickstart-deploy-to-azure?view=vs-2019)
-- [Deploy GitHub source code repositories to an Azure App Service](https://blogs.msdn.microsoft.com/benjaminperkins/2017/05/10/deploy-github-source-code-repositories-to-an-azure-app-service/)
