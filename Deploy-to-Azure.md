@@ -27,13 +27,13 @@ To deploy Fanray to Azure App Services, at a minimum you need
 
 Go to Azure Portal, click on New and choose __Web App + SQL template__ will create these. Note you will also end up creating a __Resource Group__, __Service Plan__ and __SQL Server__ through this process.
 
-## Connection String
+### Connection String
 
 After creating the resources, go to your App Service > Application settings, under Connection strings there should be an entry named “**defaultConnection**” created for you and it points to the SQL server and database you just created.
 
 ![](img/Azure-defaultconnection.png)
 
-## Additional Resources
+### Additional Resources
 
 **Storage Account** and **Application Insights** are not required, but I recommend them.
 
