@@ -6,7 +6,7 @@
 
 ## Overview
 
-Azure provides many options to host a web application, you can choose whatever works for you. The simplest way may be just to create an [Azure App Service](https://docs.microsoft.com/en-us/azure/app-service/) with a [SQL Database](https://docs.microsoft.com/en-us/azure/sql-database/), see next section for details. As far as deployment itself there are many options too, I mostly deploy from GibHub but sometimes directly from Visual Studio too.
+Azure provides many options to host a web application, you can choose whatever works for you. The simplest way may be just to create an [Azure App Service](https://docs.microsoft.com/en-us/azure/app-service/) with a [SQL Database](https://docs.microsoft.com/en-us/azure/sql-database/), see Create Resource section below for details. As far as deployment itself there are many options too, I mostly deploy from GibHub but sometimes directly from Visual Studio too.
 
 ## Azure App Services
 
@@ -25,11 +25,7 @@ To deploy Fanray to Azure App Services, at a minimum you need
 - **Azure App Service**
 - **SQL Database**
 
-Go to Azure Portal, click on New and choose **Web App + SQL template** will create these. Note you will also end up creating a Resource Group, Service Plan and SQL Server through this process.
-
-Here is a screen shot of mine afterward, you can name the resources anything.
-
-![](img/Azure-Resources.png)
+Go to Azure Portal, click on New and choose __Web App + SQL template__ will create these. Note you will also end up creating a __Resource Group__, __Service Plan__ and __SQL Server__ through this process.
 
 ## Connection String
 
