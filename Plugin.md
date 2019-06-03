@@ -1,8 +1,7 @@
 - [Overview](#overview)
 - [Plugin Project](#plugin-project)
 - [Plugin Manifest File](#plugin-manifest-file)
-- [Plugin Base Class](#plugin-base-class)
-- [Your Plugin Class](#your-plugin-class)
+- [Plugin Class](#plugin-class)
 - [Plugin Settings](#plugin-settings)
 - [Plugin UI](#plugin-ui)
 - [Events](#events)
@@ -75,7 +74,7 @@ Each plugin requires a manifest file called `plugin.json` to be at the root of t
 
 Most of the properties are self-explanatory and they represent plugin information to be displayed inside the Admin Panel. The `type` property has the plugin's .NET class and assembly names, so this string is written in the format of __"Namespace.PluginClass, Assembly"__. This property must be accurate, it's used by the system to instantiate the actual type of the plugin.
 
-## Plugin Base Class
+## Plugin Class
 
 A plugin is a class that derives from the `Plugin` base class.
 
@@ -142,8 +141,6 @@ The `Configure` and `ConfigureServices` methods are used if your plugin depends 
 The `GetFootContentViewName`, `GetFootScriptsViewName` and `GetStylesViewName` methods are used to inject html elments, js scripts and css styles into the theme view layout.
 
 The actual UI elements are Razor views (.cshtml) that live inside plugin's `Components` folder with a simple ViewComponent class that returns the view.
-
-## Your Plugin Class
 
 Here is the `ForkMeRibbonPlugin` class.
 

@@ -8,7 +8,7 @@ Fanray is a blog and web app starter kit for .NET Core. Its extensible design al
 
 - **Plugins**: A [[plugin]] adds a feature that can be turned on or off by activating or deactivating the plugin, it may or may not have any UI element. Develop a plugin when the feature is optional to the core app. Plugins help the core stay focused on essential functionality and not to become bloated.
 
-- **Themes**: A theme is the website visitors see, it has a set of pages deisngers have full control over. It may contain 0 or more widget areas to display widgets, and plugin areas for injecting plugin UI elements.
+- **Themes**: A [[theme]] is the website visitors see, it has a set of pages deisngers have full control over. It may contain 0 or more widget areas to display widgets, and plugin areas for injecting plugin UI elements.
 
 - **Applications**: An application is a major functionality people can use, like a blog, forum or ecomerce etc.
 

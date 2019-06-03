@@ -31,5 +31,5 @@
 - [[Settings]]
 - [[Storage]]
 - [[Testing]]
-- [[Themes]]
+- [[Theme]]
 - [[Widget]]
