@@ -1,14 +1,14 @@
-Composer is where you produce a post. It has 3 parts shown in the picture below with different color of rectangles, Topbar (red), Sidebar (green) and Editor (orange). A post can be either published or draft, depending on this status the Composer behaves slightly differently.
+Composer is where you write a post. It has 3 parts [Topbar](#topbar), [Sidebar](#sidear) and [Editor](#editor). A post can be either __Published__ or __Draft__, depending on this status the Composer behaves slightly differently.
 
 ![](img/Admin-Composer.png)
 
 ## Topbar
 
-The Topbar of the Composer shows a list of buttons that allows you to publish, update, save (autosave), preview and close the post.
+The Topbar shows a list of buttons that allows you to publish, update, save (autosave), preview and close the post.
 
-### Autosave 
+### Autosave
 
-The Composer autosaves your work for you after you stop typing for a few seconds (by default 10 seconds). If you continue to type after a short break but before the threshold it won't carry out autosave. When autosaves happens you will see a disabled text `SAVED`. 
+The Composer autosaves your work for you after you stop typing for a few seconds (by default 10 seconds). If you continue to type after a short break but before the threshold it won't carry out autosave. When autosaves happens you will see a disabled text `SAVED`.
 
 ⚠️ It's only for drafts.  When a published post is being updated, you don't want to autosave it to accidently show the public your unfinished work.  
 
@@ -61,15 +61,17 @@ When you set the **Display post in** option to `Excerpt` on the [Blog settings](
 
 ## Editor
 
+The Editor uses CKEditor 5, it has great support for __Markdown__, it provides useful __[keyboard shortcuts](https://ckeditor.com/docs/ckeditor5/latest/features/keyboard-support.html)__, and you can copy and paste content from Microsft Word directly into the Editor. 
+
 ### Basic Content
 
-The Composer uses CKEditor5 for content editing, I highly recommend checkout its [documentation](https://ckeditor.com/docs/ckeditor5/latest/features/index.html) on how to input different content elements, [keyboard shortcuts](https://ckeditor.com/docs/ckeditor5/latest/features/keyboard-support.html) and [Markdown](https://ckeditor.com/docs/ckeditor5/latest/features/markdown.html) support.
+I highly recommend getting familiar with the editor's capabilities, so you can effectively input different contents and become more productive blogging.
 
-As a challenge, try input the following yourself
+A few example of useful shortcuts,
 
-- paste some html content without styles
-- add heading, list, bold text with markdown
-- add link without clicking the toolbar, then try move your cursor outside the link to contiune typing regular text
+- Paste html content without style: Shift + Ctrl + v
+- Add link: Ctrl + k
+- Add new line before an image: Shift + Enter
 
 ### Images
 
