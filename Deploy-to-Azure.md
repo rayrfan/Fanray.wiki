@@ -1,8 +1,6 @@
 - [Overview](#overview)
 - [Azure App Services](#azure-app-services)
 - [Create Resources](#create-resources)
-- [Connection String](#connection-string)
-- [Additional Resources](#additional-resources)
 
 ## Overview
 
