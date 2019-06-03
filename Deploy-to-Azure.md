@@ -1,15 +1,18 @@
+- [Overview](#overview)
 - [Azure App Services](#azure-app-services)
 - [Create Resources](#create-resources)
 - [Connection String](#connection-string)
 - [Additional Resources](#additional-resources)
 
+## Overview
+
+Azure provides many options to host a web application, you can choose whatever works for you. The simplest way may be just to create an [Azure App Service](https://docs.microsoft.com/en-us/azure/app-service/) with a [SQL Database](https://docs.microsoft.com/en-us/azure/sql-database/), see next section for details. As far as deployment itself there are many options too, I mostly deploy from GibHub but sometimes directly from Visual Studio too.
+
 ## Azure App Services
 
-Azure provides many options to run a web application, you can choose whatever works for you. I use Azure App Services and here is my setup.
+Though an App Serice with a SQL Database is all you need to host Fanray, Azure App Services provide you the ability to create Deployment Slots I think is worth taking a look. Deployment Slots help you test out changes before rolling them to your production. Below is my setup and workflow. I have a Production and a Staging slot, and each has their own SQL Database.
 
 ![](img/Deployment.png)
-
-App Services provide the ability to create Deployment Slots. I have a Production and a Staging slot, and each has their own SQL Database. I mostly deploy from GibHub but sometimes from Visual Studio too.  My workflow is like this.
 
 I develop and test locally using Visual Studio > I push my commits to GitHub > GitHub automatically deploys my changes to the Staging slot > If everything works right, I swap Production and Staging.
 
