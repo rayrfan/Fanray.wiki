@@ -43,7 +43,7 @@ You can choose any year, month and date, the time will just be the time you hit 
 
 ### Category
 
-When you open the Composer to create a new post, the default category will be selected for you automatically. All posts must have a least one category.  See [Admin - Categories](https://github.com/FanrayMedia/Fanray/wiki/Admin---Categories).
+When you open the Composer to create a new post, the default category will be selected for you automatically. All posts must have a least one category.  See [[Categories]].
 
 ### Tags
 
@@ -57,25 +57,28 @@ Slug is the human friendly URL.  The slug auto generates from Title when it firs
 
 ### Exerpt
 
-When you set the **Display post in** option to `Excerpt` on the [Blog settings](https://github.com/FanrayMedia/Fanray/wiki/Admin---Settings), the blog will show an excerpt for each post instead of full body.  Category and tag pages by default show excerpts.  If you leave this field blank, the blog will calculate an excerpt from post body for you.
+When you set the **Display post in** option to `Excerpt` on the blog settings, the blog will show an excerpt for each post instead of full body.  Category and tag pages by default show excerpts.  If you leave this field blank, the blog will calculate an excerpt from post body for you.
 
 ## Editor
 
-The Editor uses CKEditor 5, it has great support for __Markdown__, it provides useful __[keyboard shortcuts](https://ckeditor.com/docs/ckeditor5/latest/features/keyboard-support.html)__, and you can copy and paste content from Microsft Word directly into the Editor. 
+Fanray has chosen to CKEditor 5 as editor for its stability, easy of use, good response time and a dedicated team to constantly evolve the product. It has great support for
+
+* __Markdown__: very handy to input heading, list etc.
+* __Keyboard Shortcuts__: very useful to get around without leaving your keyboard.
+* __Microsft Word__: you can copy and paste content from MS Word directly into the Editor.
+* __Table support__: display tabular data is very easy.
 
 ### Basic Content
 
-I highly recommend getting familiar with the editor's capabilities, so you can effectively input different contents and become more productive blogging.
+I highly recommend getting familiar with the editor's capabilities, so you can effectively input different contents and become more productive blogging. A few example of useful [Keyboard Shortcuts](https://ckeditor.com/docs/ckeditor5/latest/features/keyboard-support.html),
 
-A few example of useful shortcuts,
-
+- Add link to highlighted text: Ctrl + k
 - Paste html content without style: Shift + Ctrl + v
-- Add link: Ctrl + k
 - Add new line before an image: Shift + Enter
 
 ### Images
 
-Clicking on the image icon on the toolbar will launch the Media Gallery and you can upload and select images to insert, see [Admin - Media Gallery](https://github.com/FanrayMedia/Fanray/wiki/Admin---Media-Gallery) for details.
+Clicking on the image icon on the toolbar will launch the Media Gallery and you can upload and select images to insert, see [[Media Gallery]].
 
 ### Limitations and Workarounds
 
@@ -84,4 +87,4 @@ The editor does have limitations, but CKEditor team is actively working on these
 - source code block (inline code is supported)
 - media elements such as youtube video, tweets etc.
 
-For right now, I provide [Shortcodes](https://github.com/FanrayMedia/Fanray/wiki/Shortcodes) for you to insert your source code and youtube videos.
+For right now, I provide a [[Shortcodes Plugin]] for you to insert your source code and youtube videos.

@@ -42,7 +42,7 @@ After you created your blog, go to Settings and enter your Disqus and Google Ana
 
 <img src="img/Admin-Settings.PNG" />
 
-Currently [Disqus](https://disqus.com/) is the only way to do comments, simply copy your **Disqus Shortname** and save it to your [[Admin - Settings]] under Blog settings.
+Currently [Disqus](https://disqus.com/) is the only way to do comments, simply copy your **Disqus Shortname** and save it to your Admin > Settings under Blog settings.
 
 To find your Disqus Shortname, go to disqus.com > Admin > select your site > Settings > General
 
