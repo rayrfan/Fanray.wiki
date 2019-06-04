@@ -1,4 +1,4 @@
-Fanray supports [Open Live Writer](http://openlivewriter.org/) by implementing the [MetaWeblog API](https://en.wikipedia.org/wiki/MetaWeblog).
+Fanray supports [Open Live Writer](http://openlivewriter.org/) by implementing the [[MetaWeblog API]].
 
 ## Get started
 
