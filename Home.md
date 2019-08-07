@@ -1,8 +1,12 @@
-Fanray is a blog and web app starter kit for .NET Core. Its extensible design allows you to create _plugins_, _themes_ and _widgets_. It provides basic infrastructure for building your own _applications_.
+Fanray is a blog and web app starter kit for .NET Core, built with a multitiered and extensible architecture.
 
-![](img/Architecture-Extensible-Design.png)
+## Extensibility
 
 > [Extensible design](https://en.wikipedia.org/wiki/Extensibility#Extensible_design) in software engineering is to accept that not everything can be designed in advance. A light software framework which allows for changes is provided instead. - _Wikipedia_
+
+Fanray's extensible design allows you to create _plugins_, _themes_ and _widgets_, it also provides basic infrastructure for building your own _applications_.
+
+![](img/Architecture-Extensible-Design.png)
 
 - **Widgets**: A [[widget]] is a piece of UI that displays inside widget areas. Develop a widget when you want to show a visual element that user can drag and drop between widget areas. Widget areas are either system defined or custom defined by theme designers.
 
@@ -12,11 +16,13 @@ Fanray is a blog and web app starter kit for .NET Core. Its extensible design al
 
 - **Applications**: An application is a major functionality people can use, like a blog, forum or ecomerce etc.
 
-Here is the basic flow of its tiers and their repsonsibilities.
+## Tiers and Concerns
+
+Fanray uses a common [Multitier architecture](https://en.wikipedia.org/wiki/Multitier_architecture), below is the basic flow of its tiers (a.k.a. layers) and their repsonsibilities.
 
 ![](img/Architecture-Tiers.png)
 
-- **Client**: You can interact with Fanray using either a browser or with a client that supports _MetaWeblog API_, such as [Open Live Writer](http://openlivewriter.org/).
+- **Client**: You can interact with Fanray using either a browser, see [[Composer]], or with a client that supports _MetaWeblog API_, such as [Open Live Writer](http://openlivewriter.org/).
 
 - **Web**: The __Public Site__ is a themed ASP.NET Core MVC app. It utilizes the _Skinny Controllers, Fact Models and Dumb Views_ principle to make the controllers very light on logic, the views focused mainly on presenting data, and the services centralized with business rules. The __Admin Panel__ leverages on ASP.NET Core Razor Pages, Vue.js and Vuetify.js to provide a _mini-SPAs_ application that is easily extensible to support extension setting pages.
 
